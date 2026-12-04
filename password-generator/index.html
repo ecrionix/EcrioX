@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Password Generator – Create Strong Random Passwords | EcrioX</title>
-  <meta name="description" content="Generate strong random passwords and memorable passphrases online for free. Customize length, numbers, symbols, and character sets with a 100% private in-browser generator.">
+  <title>Free Strong Password Generator – Entropy &amp; Bulk | EcrioX</title>
+  <meta name="description" content="Generate unbreakable random passwords and Diceware passphrases locally using Web Crypto API. Customize length and symbols with real-time crack strength.">
+  <meta name="keywords" content="free password generator, strong random password creator, passphrase generator online, secure crypto password maker">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://ecriox.com/password-generator/">
   <!-- Favicon & Brand Icons -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -17,15 +19,15 @@
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Free Password Generator – Create Strong Random Passwords | EcrioX">
-  <meta property="og:description" content="Generate cryptographically secure random passwords and passphrases in your browser. Zero tracking, zero storage, 100% private.">
+  <meta property="og:title" content="Free Strong Password Generator – Entropy &amp; Bulk | EcrioX">
+  <meta property="og:description" content="Generate unbreakable random passwords and Diceware passphrases locally using Web Crypto API. Customize length and symbols with real-time crack strength.">
   <meta property="og:url" content="https://ecriox.com/password-generator/">
   <meta property="og:site_name" content="EcrioX">
   
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Free Password Generator – EcrioX">
-  <meta name="twitter:description" content="Generate strong passwords and passphrases with cryptographic randomness in your browser.">
+  <meta name="twitter:title" content="Free Strong Password Generator – Entropy &amp; Bulk | EcrioX">
+  <meta name="twitter:description" content="Generate unbreakable random passwords and Diceware passphrases locally using Web Crypto API. Customize length and symbols with real-time crack strength.">
 
   <!-- Global Google Tag Manager -->
   <script>
@@ -336,6 +338,77 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ecriox.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Productivity Tools",
+      "item": "https://ecriox.com/tools/productivity/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Password Generator",
+      "item": "https://ecriox.com/password-generator/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does EcrioX guarantee password randomness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We use window.crypto.getRandomValues() , the browser's native cryptographic pseudo-random number generator (CSPRNG), combined with unbiased rejection sampling. We never use standard Math.random() , which is predictable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does EcrioX store or log my generated passwords?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never. Generated passwords exist only in your browser's temporary memory while the page is open. No passwords are sent to servers, cookies, localStorage, or analytics platforms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is password entropy and why does it matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Entropy measures unpredictability in bits. A password with 80+ bits of entropy is considered cryptographically strong and infeasible to crack with contemporary brute-force methods."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should I avoid ambiguous characters like 0, O, l, 1, and I?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On many screens and mobile fonts, capital 'O' looks identical to number '0', and lowercase 'l' looks identical to capital 'I' and number '1'. Excluding them prevents typos when typing passwords manually on mobile devices or TV screens."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -721,7 +794,7 @@
     </div>
   </footer>
 
-  <script src="../js/app.js"></script>
+  <script src="/js/app.js"></script>
   <script src="tool.js"></script>
   <script>
     // FAQ Accordion

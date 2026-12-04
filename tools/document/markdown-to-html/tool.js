@@ -148,7 +148,7 @@
   btnViewCode.addEventListener('click', () => setView('code'));
 
   btnSample.addEventListener('click', () => {
-    txtMarkdown.value = `# Welcome to EcrioX
+    txtMarkdown.value = `## Welcome to EcrioX
 
 > One Platform. Endless Possibilities.
 

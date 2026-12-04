@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Typing Progress Tracker – WPM History & Analytics Dashboard | EcrioX</title>
-  <meta name="description" content="Track your typing speed progression over time. View historical WPM charts, error breakdown analytics, personal best records, and milestone achievements.">
+  <title>Typing Speed Progress Tracker &amp; WPM Stats | EcrioX</title>
+  <meta name="description" content="Track your Words Per Minute growth, accuracy trends, and personal records locally across sessions using privacy-first browser storage.">
+  <meta name="keywords" content="typing progress tracker, wpm speed history dashboard, monitor typing improvement online">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://ecriox.com/typing-progress/">
   <!-- Favicon & Brand Icons -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -17,8 +19,8 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Typing Progress Dashboard | EcrioX">
-  <meta property="og:description" content="Track your personal typing metrics, speed improvement curves, and test records.">
+  <meta property="og:title" content="Typing Speed Progress Tracker &amp; WPM Stats | EcrioX">
+  <meta property="og:description" content="Track your Words Per Minute growth, accuracy trends, and personal records locally across sessions using privacy-first browser storage.">
   <meta property="og:url" content="https://ecriox.com/typing-progress/">
   <meta property="og:site_name" content="EcrioX">
 
@@ -121,9 +123,33 @@
     ]
   }
   </script>
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Typing Speed Progress Analytics",
+  "url": "https://ecriox.com/typing-progress/",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "All",
+  "description": "Track historical WPM speed, accuracy trends, and personal best milestones.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
 </head>
 <body>
-  <!-- Header -->
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQFRBJ9F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+<!-- Header -->
   <header class="site-header">
     <div class="header-inner container">
       <a href="/" class="brand-logo">
@@ -158,7 +184,7 @@
         <span>📊</span> Personal Analytics &amp; Improvement Tracking
       </div>
       <h1 class="arena-hero-title">
-        Your Typing <span class="highlight">Dashboard</span>
+        Typing Speed <span class="highlight">Progress Tracker</span>
       </h1>
       <p class="arena-hero-desc">
         Inspect your speed gains, accuracy consistency, and full historical log. Saved 100% locally on your browser.
@@ -353,8 +379,8 @@
     </div>
   </footer>
 
-  <script src="../js/app.js"></script>
-  <script src="../js/typing-engine.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/typing-engine.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const history = window.ECRIOX_TYPING_ENGINE ? window.ECRIOX_TYPING_ENGINE.getHistory() : [];

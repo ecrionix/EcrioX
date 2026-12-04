@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WiFi Analyzer Online – Check WiFi Signal &amp; Network Quality | EcrioX</title>
-  <meta name="description" content="Free online WiFi Analyzer. Check Wi-Fi signal strength in dBm, evaluate 2.4 GHz vs 5 GHz vs 6 GHz frequency bands, view channel interference, and troubleshoot dead zones.">
+  <title>Wi-Fi Analyzer Online – Signal &amp; Channel Check | EcrioX</title>
+  <meta name="description" content="Inspect Wi-Fi channel interference across 2.4GHz and 5GHz bands, estimate signal quality, and optimize home router channel placement cleanly.">
+  <meta name="keywords" content="wifi analyzer online, check wifi signal channel congestion, 2.4ghz 5ghz channel overlap tool">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://ecriox.com/wifi-analyzer/">
   <!-- Favicon & Brand Icons -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -17,15 +19,15 @@
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="WiFi Analyzer Online – Check WiFi Signal &amp; Network Quality | EcrioX">
-  <meta property="og:description" content="Analyze Wi-Fi signal quality in dBm, understand 2.4 GHz, 5 GHz and 6 GHz spectrums, inspect channel overlap, and optimize home wireless networks.">
+  <meta property="og:title" content="Wi-Fi Analyzer Online – Signal &amp; Channel Check | EcrioX">
+  <meta property="og:description" content="Inspect Wi-Fi channel interference across 2.4GHz and 5GHz bands, estimate signal quality, and optimize home router channel placement cleanly.">
   <meta property="og:url" content="https://ecriox.com/wifi-analyzer/">
   <meta property="og:site_name" content="EcrioX">
   
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="WiFi Analyzer Online – EcrioX">
-  <meta name="twitter:description" content="Check Wi-Fi signal in dBm, frequency channels, and optimize wireless coverage.">
+  <meta name="twitter:title" content="Wi-Fi Analyzer Online – Signal &amp; Channel Check | EcrioX">
+  <meta name="twitter:description" content="Inspect Wi-Fi channel interference across 2.4GHz and 5GHz bands, estimate signal quality, and optimize home router channel placement cleanly.">
 
   <!-- Global Google Tag Manager -->
   <script>
@@ -336,6 +338,69 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ecriox.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tech Lab",
+      "item": "https://ecriox.com/tools/tech-lab/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Wi-Fi Analyzer",
+      "item": "https://ecriox.com/wifi-analyzer/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I find my current Wi-Fi signal strength in dBm on my device?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Android, navigate to Settings > Network & Internet > Wi-Fi > tap your connected network to view signal strength in dBm. On Mac, hold the Option (τ) key and click the Wi-Fi icon in the top menu bar to view exact RSSI in dBm. On Windows, open PowerShell and type netsh wlan show interfaces ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should I avoid Wi-Fi channels other than 1, 6, or 11 on 2.4 GHz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In 2.4 GHz Wi-Fi, each channel is 20 MHz wide, but channel center frequencies are spaced only 5 MHz apart. Setting your router to an intermediate channel (like Channel 3 or Channel 8) overlaps with BOTH Channels 1 and 6, causing destructive adjacent channel interference that severely degrades packet throughput for everyone nearby."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between a Wi-Fi Range Extender and a Mesh Network?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Traditional range extenders repeat an existing wireless signal on a new network name (SSID), which cuts throughput by approximately 50% due to half-duplex retransmissions. Mesh systems use a unified network name with dedicated wireless backhaul channels and 802.11k/v/r seamless client roaming between nodes."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -714,8 +779,8 @@
     </div>
   </footer>
 
-  <script src="../js/analytics.js"></script>
-  <script src="../js/app.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/app.js"></script>
   <script src="tool.js"></script>
   <script>
     // FAQ Accordion

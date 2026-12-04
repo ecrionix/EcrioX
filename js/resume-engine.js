@@ -520,7 +520,7 @@
       return `
         <div class="resume-sheet ${tplId} size-${r.paperSize || 'a4'}" style="--theme-color: ${color}; --font-family: ${font}; font-family: ${font};">
           <header class="cv-header">
-            <h1 class="cv-name">${escapeHTML(p.fullName || 'Your Name')}</h1>
+            <div class="cv-name">${escapeHTML(p.fullName || 'Your Name')}</div>
             ${p.jobTitle ? `<div class="cv-job-title">${escapeHTML(p.jobTitle)}</div>` : ''}
             <div class="cv-contact-row">
               ${contactItems.join('<span class="cv-sep">•</span>')}

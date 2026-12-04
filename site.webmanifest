@@ -1,11 +1,11 @@
 {
-  "name": "EcrioX – Free Online PDF Tools",
+  "name": "EcrioX – Free Online PDF Tools, Utilities & Virtual Labs",
   "short_name": "EcrioX",
-  "description": "Free, fast, and privacy-conscious online PDF tools. Compress, merge, split, edit, and convert documents in your browser.",
+  "description": "Free, fast, and privacy-conscious online tools for PDF documents, images, resumes, typing tests, calculators, and interactive science virtual labs.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
-  "theme_color": "#087F50",
+  "theme_color": "#2563EB",
   "icons": [
     {
       "src": "/favicon-32x32.png",

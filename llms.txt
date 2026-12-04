@@ -1,0 +1,49 @@
+# EcrioX — Free Privacy-First Online Tools & STEM Virtual Labs
+
+> EcrioX (https://ecriox.com/) provides 95+ free, instant, client-side online utilities across PDF tools, image editing, ATS resume building, typing speed tests, calculators, developer tools, network diagnostics, Physics Virtual Labs (14 interactive 60fps simulations), and Chemistry Virtual Labs (15 simulations + 15 chemical calculators). Zero file uploads: everything executes locally inside the browser via HTML5 Canvas, WebAssembly, and Web Workers.
+
+## Core Directories
+- [EcrioX Homepage](https://ecriox.com/): Main portal featuring PDF tools, image utilities, virtual labs, career suite, and typing arena.
+- [All Online Tools Directory](https://ecriox.com/tools/): Complete searchable catalog of 95+ utilities and STEM virtual labs.
+- [Tool Categories](https://ecriox.com/categories/): Browse all 13 tool categories.
+- [PDF Learning Center](https://ecriox.com/pdf-guides/): Step-by-step document optimization, conversion, and signing guides.
+
+## PDF Tools (No Server Upload)
+- [Compress PDF to 100KB / 200KB / 500KB](https://ecriox.com/pdf-compressor/): Shrink PDF size for exam and government portals without losing text quality.
+- [Merge PDF](https://ecriox.com/merge-pdf/): Combine multiple PDFs with visual reordering offline in browser.
+- [Split PDF](https://ecriox.com/split-pdf/): Extract selected pages or split all pages into a ZIP archive.
+- [Free PDF Editor & Signer](https://ecriox.com/pdf-editor/): Add text, electronic signatures, highlights, and freehand annotations without watermarks.
+- [Organize PDF Pages](https://ecriox.com/advanced-pdf-organizer/): Drag-and-drop PDF organizer to rotate, reorder, duplicate, and delete pages.
+- [PDF to Word Converter (.docx)](https://ecriox.com/pdf-to-word/): Convert PDF to editable Microsoft Word DOCX locally.
+- [OCR Searchable PDF](https://ecriox.com/tools/ocr-pdf/): Make scanned PDFs and photos searchable with selectable text layers.
+- [JPG to PDF](https://ecriox.com/jpg-to-pdf/) | [PDF to JPG](https://ecriox.com/pdf-to-jpg/) | [Add Page Numbers](https://ecriox.com/add-page-numbers-to-pdf/) | [Crop PDF](https://ecriox.com/crop-pdf/)
+
+## Image Tools (Client-Side)
+- [Image Resizer](https://ecriox.com/image-resizer/) | [Image Compressor](https://ecriox.com/tools/image-compressor/) | [Background Remover](https://ecriox.com/background-remover/)
+- [Online OCR Image to Text](https://ecriox.com/image-to-text/): Extract text from JPG, PNG, and screenshots in 1 click.
+- [Image Color Picker](https://ecriox.com/image-color-picker/): 10x eyedropper loupe for HEX, RGB, HSL, and CMYK codes.
+- [HEIC to JPG Converter](https://ecriox.com/heic-to-jpg/) | [PNG to WebP](https://ecriox.com/png-to-webp/) | [EXIF Metadata Remover](https://ecriox.com/image-metadata-remover/)
+
+## Physics Virtual Labs (14 Interactive Sims)
+- [Physics Virtual Labs Hub](https://ecriox.com/physics-labs/)
+- [Projectile Motion](https://ecriox.com/physics-labs/projectile-motion-simulator/) | [Newton's Laws](https://ecriox.com/physics-labs/newtons-laws-simulator/) | [Simple Pendulum](https://ecriox.com/physics-labs/simple-pendulum-experiment/) | [1D Collision](https://ecriox.com/physics-labs/collision-simulator/) | [Gravity & Orbit](https://ecriox.com/physics-labs/gravity-orbit-simulator/)
+- [Electric Circuit (Ohm's Law)](https://ecriox.com/physics-labs/electric-circuit-simulator/) | [Coulomb's Law](https://ecriox.com/physics-labs/coulombs-law-electric-field/) | [Electromagnetic Induction](https://ecriox.com/physics-labs/electromagnetic-induction/) | [RC Circuit](https://ecriox.com/physics-labs/rc-circuit-simulator/)
+- [Ray Optics](https://ecriox.com/physics-labs/ray-optics-simulator/) | [Wave Simulator](https://ecriox.com/physics-labs/wave-simulator/) | [Doppler Effect](https://ecriox.com/physics-labs/doppler-effect-simulator/) | [Heat Transfer](https://ecriox.com/physics-labs/heat-transfer-simulator/) | [Photoelectric Effect](https://ecriox.com/physics-labs/photoelectric-effect-simulator/)
+
+## Chemistry Virtual Labs & Calculators
+- [Chemistry Virtual Labs Hub](https://ecriox.com/chemistry-labs/)
+- [15 Master Chemistry Calculators](https://ecriox.com/chemistry-labs/calculators/): Molarity, molality, M1V1=M2V2 dilution, molecular mass, pH/pOH, stoichiometry, limiting reagent, ideal gas law, Faraday electrolysis.
+- [Periodic Table (118 Elements)](https://ecriox.com/chemistry-labs/interactive-periodic-table/) | [Acid-Base Titration](https://ecriox.com/chemistry-labs/acid-base-titration/) | [Chemical Equation Balancer](https://ecriox.com/chemistry-labs/chemical-equation-balancer/) | [3D Molecular Viewer](https://ecriox.com/chemistry-labs/3d-molecular-viewer/)
+
+## Career Studio (Free ATS Tools, Zero Watermark)
+- [Free ATS Resume Builder](https://ecriox.com/resume-builder/) | [Free ATS Resume Checker](https://ecriox.com/ats-resume-checker/) | [20+ ATS Resume Templates](https://ecriox.com/resume-templates/)
+- [Resume Job Matcher](https://ecriox.com/resume-job-matcher/) | [Cover Letter Generator](https://ecriox.com/cover-letter-generator/) | [Resume Bullet Improver](https://ecriox.com/resume-bullet-improver/) | [Summary Generator](https://ecriox.com/professional-summary-generator/)
+
+## Typing Speed Arena & Exam Practice
+- [Typing Speed Test](https://ecriox.com/typing-speed-test/) | [1-Minute WPM Test](https://ecriox.com/wpm-test/) | [Hindi Typing Test (CPCT/SSC/Inscript)](https://ecriox.com/hindi-typing-test/)
+- [English Typing Test](https://ecriox.com/english-typing-test/) | [Programming Code Typing](https://ecriox.com/programming-typing-test/) | [Keyboard & Typing Games](https://ecriox.com/typing-games/) | [Speed Typing Certificate](https://ecriox.com/typing-certificate/)
+
+## Calculators, Developer & Network Lab
+- [GST Calculator India (CGST/SGST/IGST)](https://ecriox.com/gst-calculator/) | [Loan EMI Calculator](https://ecriox.com/tools/calculators/emi/) | [Exact Age Calculator](https://ecriox.com/age-calculator/) | [Invoice Generator](https://ecriox.com/invoice-generator/)
+- [Upload & Internet Speed Test](https://ecriox.com/internet-speed-test/) | [5G Band Checker](https://ecriox.com/5g-band-checker/) | [Wi-Fi Analyzer](https://ecriox.com/wifi-analyzer/) | [World Live Cameras](https://ecriox.com/world-live-cameras/)
+- [JSON Formatter](https://ecriox.com/tools/developer/json-formatter/) | [Base64](https://ecriox.com/tools/developer/base64/) | [SHA-256 Hash](https://ecriox.com/tools/developer/hash-generator/) | [UUID v4](https://ecriox.com/tools/developer/uuid-generator/) | [Lorem Ipsum](https://ecriox.com/tools/text/lorem-ipsum/)

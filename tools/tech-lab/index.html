@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Technology &amp; Device Lab – Internet Speed, Wi-Fi &amp; 5G Tools | EcrioX</title>
-  <meta name="description" content="Explore, test, and understand the technology behind everyday devices. Measure broadband speeds with our animated speed test, analyze Wi-Fi signal in dBm, and check phone 5G band compatibility.">
+  <title>Tech &amp; Network Lab – Speed Test, Wi-Fi &amp; 5G | EcrioX</title>
+  <meta name="description" content="Diagnose your network and phone hardware: run real-time upload/download speed tests, analyze Wi-Fi channels, and check carrier 5G NR bands free.">
+  <meta name="keywords" content="tech diagnostic tools, internet speed test, wifi channel analyzer, 5g band compatibility checker">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://ecriox.com/tools/tech-lab/">
   <!-- Favicon & Brand Icons -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -17,15 +19,15 @@
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Technology &amp; Device Lab – Internet, Wi-Fi &amp; 5G Diagnostics | EcrioX">
-  <meta property="og:description" content="Test real-time internet speed, analyze Wi-Fi signal quality in dBm, and verify smartphone 5G band support.">
+  <meta property="og:title" content="Tech &amp; Network Lab – Speed Test, Wi-Fi &amp; 5G | EcrioX">
+  <meta property="og:description" content="Diagnose your network and phone hardware: run real-time upload/download speed tests, analyze Wi-Fi channels, and check carrier 5G NR bands free.">
   <meta property="og:url" content="https://ecriox.com/tools/tech-lab/">
   <meta property="og:site_name" content="EcrioX">
   
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Technology &amp; Device Lab – EcrioX">
-  <meta name="twitter:description" content="Test broadband speeds, analyze Wi-Fi signal levels, and check smartphone 5G network bands.">
+  <meta name="twitter:title" content="Tech &amp; Network Lab – Speed Test, Wi-Fi &amp; 5G | EcrioX">
+  <meta name="twitter:description" content="Diagnose your network and phone hardware: run real-time upload/download speed tests, analyze Wi-Fi channels, and check carrier 5G NR bands free.">
 
   <!-- Global Google Tag Manager -->
   <script>
@@ -78,6 +80,69 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ecriox.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "All Tools",
+      "item": "https://ecriox.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Tech & Network Lab",
+      "item": "https://ecriox.com/tools/tech-lab/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does my speed test result differ from my ISP's advertised speed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Internet Service Providers advertise theoretical maximum link speeds to the local optical line terminal. Real-world browser speed tests measure end-to-end throughput, which is affected by home Wi-Fi signal attenuation, local network congestion, background apps, device CPU overhead, and the physical distance to edge servers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can web browsers scan all nearby Wi-Fi routers automatically?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. For security and physical privacy reasons, standard W3C browser specifications strictly isolate web pages from raw 802.11 network interfaces. Browsers cannot sniff neighbor SSIDs, MAC addresses, or raw beacon frames. Our Wi-Fi Analyzer exposes verified connection telemetry where permitted, paired with a comprehensive diagnostic engine for manual signal analysis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why doesn't a phone with 5G support always get 5G service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A phone must physically support the specific frequency band (e.g. n78, n28, n41) deployed by your local telecom operator. Additionally, your carrier must have enabled software provisioning for that specific model, your SIM card must be 5G-ready, and you must be within tower line-of-sight."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -134,7 +199,7 @@
           <span>Technology &amp; Device Lab</span>
         </nav>
         <span class="section-pill">Technology &amp; Device Lab</span>
-        <h1 class="page-title">Explore, Test &amp; Understand Everyday Technology</h1>
+        <h1 class="page-title">Tech &amp; Network Tools: Speed Test, Wi-Fi &amp; 5G Checker</h1>
         <p class="page-subtitle">
           Diagnose real-time network throughput, evaluate Wi-Fi signal quality in dBm, and verify smartphone 5G/4G band compatibility across global mobile carriers.
         </p>
@@ -309,9 +374,9 @@
     </div>
   </footer>
 
-  <script src="../../js/tools-registry.js"></script>
-  <script src="../../js/analytics.js"></script>
-  <script src="../../js/app.js"></script>
+  <script src="/js/tools-registry.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/app.js"></script>
   <script>
     document.querySelectorAll('.faq-question').forEach(btn => {
       btn.addEventListener('click', () => {
