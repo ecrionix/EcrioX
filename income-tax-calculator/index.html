@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Income Tax Calculator India (New vs Old) | EcrioX</title>
+  <meta name="description" content="Compare New vs Old Regime income tax liability cleanly for FY 2025-26 &amp; 2026-27. Supports age groups, 80C, 80D, HRA, NPS &amp; slab breakdown free.">
+  <meta name="keywords" content="income tax calculator india, new vs old tax regime calculator, fy 2025-26 income tax calculator, tax slab calculator, section 87a rebate, 80c 80d deduction calculator">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ecriox.com/income-tax-calculator/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Income Tax Calculator India (New vs Old) | EcrioX">
+  <meta property="og:description" content="Side-by-side New vs Old Income Tax Regime comparison with Section 80C, 80D, HRA, NPS, Standard Deduction, Section 87A rebate, and slab-by-slab breakdown.">
+  <meta property="og:url" content="https://ecriox.com/income-tax-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EcrioX">
+  <meta property="og:image" content="https://ecriox.com/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Income Tax Calculator India (New vs Old) | EcrioX">
+  <meta name="twitter:description" content="Compare New vs Old Regime income tax liability with 80C, 80D, HRA, NPS, surcharge, and 4% cess breakdown.">
+  <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PQFRBJ9F');</script>
+
+  <!-- JSON-LD WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "EcrioX Income Tax Calculator India",
+    "url": "https://ecriox.com/income-tax-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Side-by-side New Tax Regime vs Old Tax Regime comparison",
+      "Age group support: Below 60, Senior Citizen (60-80), Super Senior (80+)",
+      "Full deduction support for 80C, 80D, NPS 80CCD(1B), HRA, and Home Loan Sec 24(b)",
+      "Includes Standard Deduction, Section 87A rebate with marginal relief, surcharge & 4% cess"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ecriox.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Calculators",
+        "item": "https://ecriox.com/tools/calculators/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Income Tax Calculator",
+        "item": "https://ecriox.com/income-tax-calculator/"
+      }
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "When is the Old Tax Regime still better than the New Tax Regime?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Because the New Regime offers lower slab rates and a ₹12,00,000 Section 87A taxable limit (effectively zero tax up to ₹12.75 Lakh for salaried individuals), the Old Regime generally only saves more if you claim heavy combined deductions across HRA, ₹1.5 Lakh 80C, ₹2 Lakh Home Loan interest, NPS 80CCD(1B), and health insurance 80D—typically exceeding ₹4.5 Lakh to ₹8 Lakh at higher brackets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the New Tax Regime allow Section 80C or HRA deductions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Under the New Tax Regime, common Chapter VI-A deductions like 80C, 80D, 80CCD(1B), and HRA exemption are not permitted—only the ₹75,000 Standard Deduction (for salaried taxpayers) and employer NPS contributions u/s 80CCD(2) apply."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does marginal relief work above ₹12 Lakh taxable income in the New Regime?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If your taxable income slightly crosses ₹12,00,000 (for instance ₹12,20,000), your tax before 4% cess is capped at the amount exceeding ₹12,00,000 so you never lose more in tax than the extra income earned."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Anti-FOUT Theme Script -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("ecriox_theme_preference");
+      const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (systemDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6672302762343789" crossorigin="anonymous"></script>
+
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+
+  <style>
+    .calculator-layout { max-width: 1000px; margin: 0 auto; }
+    .main-tool-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 1.25rem;
+    }
+    .field-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .field-group label { font-size: 0.85rem; font-weight: 700; color: var(--text-main); }
+    .deduction-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .deduction-title {
+      font-size: 0.86rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-bottom: 0.9rem;
+    }
+    .result-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+    .result-tile {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+    }
+    .result-tile.highlight {
+      background: var(--color-primary-light);
+      border-color: var(--color-primary-border);
+    }
+    .result-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-bottom: 0.3rem;
+    }
+    .result-value { font-size: 1.65rem; font-weight: 800; color: var(--text-main); }
+    .result-tile.highlight .result-value { color: var(--color-primary); }
+    .verdict-banner {
+      margin-top: 1.15rem;
+      padding: 0.95rem 1.15rem;
+      border-radius: var(--radius-md);
+      background: rgba(22, 163, 74, 0.1);
+      border: 1px solid rgba(22, 163, 74, 0.3);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .tax-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.25rem;
+      font-size: 0.9rem;
+    }
+    .tax-table th, .tax-table td {
+      padding: 0.72rem 0.65rem;
+      border-bottom: 1px solid var(--border-color);
+      text-align: right;
+      color: var(--text-main);
+    }
+    .tax-table th:first-child, .tax-table td:first-child { text-align: left; }
+    .tax-table th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+    }
+    .seo-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      margin: 2.5rem 0;
+    }
+    .seo-section h2 { margin-bottom: 1rem; color: var(--text-main); }
+    .seo-section p, .seo-section li { color: var(--text-muted); line-height: 1.7; margin-bottom: 0.75rem; }
+    .faq-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+    .faq-item { border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; background: var(--bg-surface); }
+    .faq-question { padding: 1.15rem 1.25rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-surface); border: none; width: 100%; text-align: left; color: var(--text-main); font-size: 1rem; }
+    .faq-answer { padding: 0 1.25rem 1.15rem; color: var(--text-muted); line-height: 1.6; display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-icon { transition: transform 0.2s ease; flex-shrink: 0; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .related-card {
+      display: block; padding: 1.15rem; border: 1px solid var(--border-color); border-radius: var(--radius-md);
+      background: var(--bg-subtle); text-decoration: none; color: var(--text-main); transition: var(--transition);
+    }
+    .related-card:hover { border-color: var(--color-primary); transform: translateY(-2px); }
+    @media (max-width: 640px) {
+      .main-tool-card { padding: 1.25rem; }
+      .seo-section { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQFRBJ9F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="/" class="brand-logo" aria-label="EcrioX Home">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/tools/" class="nav-link active">All Tools</a>
+        <a href="/tools/image/" class="nav-link">Image Tools</a>
+        <a href="/tools/pdf/" class="nav-link">PDF Tools</a>
+        <a href="/tools/calculators/" class="nav-link">Calculators</a>
+        <a href="/categories/" class="nav-link">Categories</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container" style="padding-top: 2rem; padding-bottom: 4rem;">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 1.5rem;">
+      <a href="/">Home</a>
+      <span class="bc-sep">/</span>
+      <a href="/tools/calculators/">Calculators</a>
+      <span class="bc-sep">/</span>
+      <span class="bc-current">Income Tax Calculator</span>
+    </nav>
+
+    <div class="calculator-layout">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="badge" style="background: var(--color-primary-light); color: var(--color-primary); font-weight: 700; margin-bottom: 0.75rem; display: inline-block;">FY 2025-26 &amp; 2026-27 • NEW VS OLD REGIME</span>
+        <h1 style="font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; color: var(--text-main); margin-bottom: 0.75rem; letter-spacing: -0.02em;">Income Tax Calculator India</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 700px; margin: 0 auto;">
+          Compare your exact annual tax payable under the New Tax Regime and Old Tax Regime side-by-side with 80C, 80D, HRA, NPS, Standard Deduction, Section 87A rebate, and 4% cess.
+        </p>
+      </div>
+
+      <div class="main-tool-card">
+        <div class="form-grid">
+          <div class="field-group">
+            <label for="input-income">Gross Annual Income (₹)</label>
+            <input type="number" id="input-income" class="control-input" min="0" step="10000" value="1500000">
+          </div>
+          <div class="field-group">
+            <label for="input-other-income">Other Taxable Income (Interest/FD, ₹)</label>
+            <input type="number" id="input-other-income" class="control-input" min="0" step="5000" value="0">
+          </div>
+          <div class="field-group">
+            <label for="select-age">Age Group (Old Regime Slab)</label>
+            <select id="select-age" class="control-input">
+              <option value="below60" selected>Below 60 Years</option>
+              <option value="senior">Senior Citizen (60 – 80 Years)</option>
+              <option value="supersenior">Super Senior (80+ Years)</option>
+            </select>
+          </div>
+          <div class="field-group" style="justify-content: center;">
+            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; margin-top: 0.75rem;">
+              <input type="checkbox" id="chk-salaried" checked style="width: 16px; height: 16px; accent-color: var(--color-primary);">
+              <span>Salaried Individual (Std Deduction)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="deduction-box">
+          <div class="deduction-title">Old Regime Deductions &amp; Exemptions (Plus Optional Employer NPS 80CCD(2))</div>
+          <div class="form-grid" style="margin-bottom: 0;">
+            <div class="field-group">
+              <label for="input-80c">Sec 80C (PF, PPF, ELSS — Max ₹1.5L)</label>
+              <input type="number" id="input-80c" class="control-input" min="0" max="150000" step="5000" value="150000">
+            </div>
+            <div class="field-group">
+              <label for="input-80d">Sec 80D Health Insurance (₹)</label>
+              <input type="number" id="input-80d" class="control-input" min="0" max="100000" step="2500" value="25000">
+            </div>
+            <div class="field-group">
+              <label for="input-nps">Sec 80CCD(1B) NPS Self (Max ₹50k)</label>
+              <input type="number" id="input-nps" class="control-input" min="0" max="50000" step="5000" value="0">
+            </div>
+            <div class="field-group">
+              <label for="input-hra">Exempt HRA + LTA (<a href="/hra-calculator/" style="color: var(--color-primary);">Calculate HRA</a>)</label>
+              <input type="number" id="input-hra" class="control-input" min="0" step="5000" value="120000">
+            </div>
+            <div class="field-group">
+              <label for="input-homeloan">Sec 24(b) Home Loan Interest (Max ₹2L)</label>
+              <input type="number" id="input-homeloan" class="control-input" min="0" max="200000" step="10000" value="0">
+            </div>
+            <div class="field-group">
+              <label for="input-80ccd2">Employer NPS 80CCD(2) (Both Regimes)</label>
+              <input type="number" id="input-80ccd2" class="control-input" min="0" step="5000" value="0">
+            </div>
+          </div>
+        </div>
+
+        <div class="result-grid">
+          <div class="result-tile highlight">
+            <div class="result-label">New Regime Total Tax</div>
+            <div class="result-value" id="res-new-tax">₹97,500</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label">Old Regime Total Tax</div>
+            <div class="result-value" id="res-old-tax">₹1,62,760</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label">Best Regime Monthly TDS</div>
+            <div class="result-value" id="res-monthly-tds">₹8,125</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label">Effective Tax Rate</div>
+            <div class="result-value" id="res-eff-rate">6.50%</div>
+          </div>
+        </div>
+
+        <div class="verdict-banner" id="verdict-banner"></div>
+
+        <div style="overflow-x: auto;">
+          <table class="tax-table">
+            <thead>
+              <tr>
+                <th>Tax Component</th>
+                <th>New Tax Regime (₹)</th>
+                <th>Old Tax Regime (₹)</th>
+              </tr>
+            </thead>
+            <tbody id="tax-breakdown-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- AdSense Unit -->
+      <div style="margin: 2rem 0; text-align: center;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6672302762343789"
+             data-ad-slot="auto"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="seo-section">
+        <h2>New vs Old Tax Regime Key Rules Explained</h2>
+        <ul style="padding-left: 1.25rem;">
+          <li><strong>Standard Deduction:</strong> Salaried individuals receive ₹75,000 under the New Regime and ₹50,000 under the Old Regime.</li>
+          <li><strong>Section 87A Rebate:</strong> Resident individuals with taxable income up to ₹12,00,000 in the New Regime (with marginal relief just above ₹12L) or up to ₹5,00,000 in the Old Regime pay ₹0 basic income tax.</li>
+          <li><strong>Surcharge &amp; Cess:</strong> High-income surcharges apply above ₹50 Lakh (capped at 25% under the New Regime vs 37% under the Old Regime above ₹5 Cr), plus mandatory 4% Health &amp; Education Cess.</li>
+        </ul>
+      </section>
+
+      <section class="seo-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>When is the Old Tax Regime still better than the New Tax Regime?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Because the New Regime offers lower slab rates and a ₹12,00,000 Section 87A taxable limit (effectively zero tax up to ₹12.75 Lakh for salaried individuals), the Old Regime generally only saves more if you claim heavy combined deductions across HRA, ₹1.5 Lakh 80C, ₹2 Lakh Home Loan interest, NPS 80CCD(1B), and health insurance 80D—typically exceeding ₹4.5 Lakh to ₹8 Lakh at higher brackets.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Does the New Tax Regime allow Section 80C or HRA deductions?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              No. Under the New Tax Regime, common Chapter VI-A deductions like 80C, 80D, 80CCD(1B), and HRA exemption are not permitted—only the ₹75,000 Standard Deduction (for salaried taxpayers) and employer NPS contributions u/s 80CCD(2) apply.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How does marginal relief work above ₹12 Lakh taxable income in the New Regime?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              If your taxable income slightly crosses ₹12,00,000 (for instance ₹12,20,000), your tax before 4% cess is capped at the amount exceeding ₹12,00,000 so you never lose more in tax than the extra income earned.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-section">
+        <h2>Related Tax &amp; Finance Calculators</h2>
+        <div class="related-grid">
+          <a href="/salary-calculator/" class="related-card">
+            <strong>In-Hand Salary Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Compute exact monthly take-home pay from CTC.</div>
+          </a>
+          <a href="/hra-calculator/" class="related-card">
+            <strong>HRA Exemption Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Calculate exact tax-exempt House Rent Allowance.</div>
+          </a>
+          <a href="/ppf-calculator/" class="related-card">
+            <strong>PPF Maturity Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Plan tax-free Sec 80C PPF wealth growth.</div>
+          </a>
+          <a href="/sip-calculator/" class="related-card">
+            <strong>SIP &amp; Lumpsum Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Project ELSS &amp; mutual fund compounding.</div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo">
+          <span class="logo-mark">⚡</span>
+          <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+        </a>
+        <p>Free, privacy-first browser utilities for PDF, Image, Text, and Finance workflows.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/tools/">All Tools</a>
+        <a href="/tools/calculators/">Calculators</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/tools-registry.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="tool.js"></script>
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

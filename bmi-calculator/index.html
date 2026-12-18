@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI &amp; Ideal Weight Calculator (Metric &amp; US) | EcrioX</title>
+  <meta name="description" content="Calculate Body Mass Index (BMI), healthy weight range, BMI Prime, BMR &amp; daily calories cleanly. Supports kg/cm and ft/in/lbs plus Asian &amp; WHO cutoffs.">
+  <meta name="keywords" content="bmi calculator, body mass index calculator, healthy weight calculator, indian asian bmi cutoff calculator, bmr calorie calculator, metric imperial bmi">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ecriox.com/bmi-calculator/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BMI &amp; Ideal Weight Calculator (Metric &amp; US) | EcrioX">
+  <meta property="og:description" content="Instant Body Mass Index, healthy weight range, BMR &amp; daily calorie calculator supporting both Metric (kg/cm) and US Imperial (lbs/ft/in) units.">
+  <meta property="og:url" content="https://ecriox.com/bmi-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EcrioX">
+  <meta property="og:image" content="https://ecriox.com/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BMI &amp; Ideal Weight Calculator (Metric &amp; US) | EcrioX">
+  <meta name="twitter:description" content="Check your BMI, ideal weight range, BMR, and daily maintenance calories in kg/cm or ft/in/lbs.">
+  <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PQFRBJ9F');</script>
+
+  <!-- JSON-LD WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "EcrioX BMI & Ideal Weight Calculator",
+    "url": "https://ecriox.com/bmi-calculator/",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Dual Metric (kg/cm) and US Imperial (lbs/ft/in) BMI calculation",
+      "WHO Global and WHO Asian / Indian BMI cutoff classification switch",
+      "Healthy target weight range, BMI Prime, and interactive visual BMI spectrum gauge",
+      "Mifflin-St Jeor BMR and daily maintenance calories (TDEE) estimation"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ecriox.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Calculators",
+        "item": "https://ecriox.com/tools/calculators/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "BMI Calculator",
+        "item": "https://ecriox.com/bmi-calculator/"
+      }
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is Body Mass Index (BMI) calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Metric units, BMI equals weight in kilograms divided by height in meters squared (kg / m²). In Imperial units, BMI equals 703 × weight in pounds divided by height in inches squared."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do Indian and Asian health guidelines use lower BMI thresholds?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Clinical studies show South Asian populations carry higher visceral body fat at lower body weights compared to European populations. Therefore, Asian-Pacific guidelines classify 23.0–24.9 as Overweight and 25.0+ as Obese, instead of 25.0 and 30.0."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the limitations of BMI for athletes and seniors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BMI does not distinguish between dense muscle mass and body fat. Muscular athletes may register as Overweight despite low body fat, while sedentary individuals can carry excess abdominal fat inside a Normal BMI range."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Anti-FOUT Theme Script -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("ecriox_theme_preference");
+      const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (systemDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6672302762343789" crossorigin="anonymous"></script>
+
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+
+  <style>
+    .calculator-layout { max-width: 960px; margin: 0 auto; }
+    .main-tool-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .top-toggles {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .unit-tabs {
+      display: inline-grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.45rem;
+    }
+    .unit-btn {
+      padding: 0.6rem 1.05rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    .unit-btn.active {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #ffffff;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+    .field-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .field-group label { font-size: 0.86rem; font-weight: 700; color: var(--text-main); }
+    .result-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+    .result-tile {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+    }
+    .result-tile.highlight {
+      background: var(--color-primary-light);
+      border-color: var(--color-primary-border);
+    }
+    .result-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-bottom: 0.3rem;
+    }
+    .result-value { font-size: 1.6rem; font-weight: 800; color: var(--text-main); }
+    .result-tile.highlight .result-value { color: var(--color-primary); }
+    .gauge-wrap { margin-top: 1.4rem; }
+    .gauge-track {
+      position: relative;
+      height: 16px;
+      border-radius: var(--radius-full);
+      background: linear-gradient(90deg, #3B82F6 0% 22%, #16A34A 22% 52%, #F59E0B 52% 72%, #DC2626 72% 100%);
+      margin: 0.5rem 0;
+    }
+    .gauge-pointer {
+      position: absolute;
+      top: -5px;
+      width: 6px;
+      height: 26px;
+      border-radius: 3px;
+      background: var(--text-main);
+      border: 2px solid var(--bg-surface);
+      transform: translateX(-50%);
+      transition: left 0.25s ease;
+    }
+    .gauge-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .ref-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+    }
+    .ref-table th, .ref-table td {
+      padding: 0.72rem 0.75rem;
+      border-bottom: 1px solid var(--border-color);
+      text-align: left;
+      color: var(--text-main);
+    }
+    .ref-table th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+    }
+    .seo-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      margin: 2.5rem 0;
+    }
+    .seo-section h2 { margin-bottom: 1rem; color: var(--text-main); }
+    .seo-section p, .seo-section li { color: var(--text-muted); line-height: 1.7; margin-bottom: 0.75rem; }
+    .faq-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+    .faq-item { border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; background: var(--bg-surface); }
+    .faq-question { padding: 1.15rem 1.25rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-surface); border: none; width: 100%; text-align: left; color: var(--text-main); font-size: 1rem; }
+    .faq-answer { padding: 0 1.25rem 1.15rem; color: var(--text-muted); line-height: 1.6; display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-icon { transition: transform 0.2s ease; flex-shrink: 0; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .related-card {
+      display: block; padding: 1.15rem; border: 1px solid var(--border-color); border-radius: var(--radius-md);
+      background: var(--bg-subtle); text-decoration: none; color: var(--text-main); transition: var(--transition);
+    }
+    .related-card:hover { border-color: var(--color-primary); transform: translateY(-2px); }
+    @media (max-width: 640px) {
+      .main-tool-card { padding: 1.25rem; }
+      .seo-section { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQFRBJ9F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="/" class="brand-logo" aria-label="EcrioX Home">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/tools/" class="nav-link active">All Tools</a>
+        <a href="/tools/image/" class="nav-link">Image Tools</a>
+        <a href="/tools/pdf/" class="nav-link">PDF Tools</a>
+        <a href="/tools/calculators/" class="nav-link">Calculators</a>
+        <a href="/categories/" class="nav-link">Categories</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container" style="padding-top: 2rem; padding-bottom: 4rem;">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 1.5rem;">
+      <a href="/">Home</a>
+      <span class="bc-sep">/</span>
+      <a href="/tools/calculators/">Calculators</a>
+      <span class="bc-sep">/</span>
+      <span class="bc-current">BMI Calculator</span>
+    </nav>
+
+    <div class="calculator-layout">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="badge" style="background: var(--color-primary-light); color: var(--color-primary); font-weight: 700; margin-bottom: 0.75rem; display: inline-block;">METRIC &amp; US IMPERIAL • WHO GLOBAL &amp; ASIAN CUTOFFS</span>
+        <h1 style="font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; color: var(--text-main); margin-bottom: 0.75rem; letter-spacing: -0.02em;">BMI &amp; Ideal Weight Calculator</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 700px; margin: 0 auto;">
+          Calculate your Body Mass Index (BMI), healthy target weight range, BMI Prime, and daily calorie needs (BMR &amp; TDEE) in Metric or US Imperial units.
+        </p>
+      </div>
+
+      <div class="main-tool-card">
+        <div class="top-toggles">
+          <div class="unit-tabs" id="unit-tabs">
+            <button type="button" class="unit-btn active" data-unit="metric">Metric (kg / cm)</button>
+            <button type="button" class="unit-btn" data-unit="imperial">US / Imperial (lbs / ft-in)</button>
+          </div>
+          <select id="select-standard" class="control-input" style="max-width: 280px;">
+            <option value="who" selected>WHO Global Standard (18.5 – 24.9)</option>
+            <option value="asian">WHO Asian / Indian Standard (18.5 – 22.9)</option>
+          </select>
+        </div>
+
+        <div class="form-grid">
+          <div class="field-group" id="metric-height-group">
+            <label for="input-cm">Height (cm)</label>
+            <input type="number" id="input-cm" class="control-input" min="80" max="260" step="0.5" value="170">
+          </div>
+
+          <div class="field-group" id="imp-height-group" style="display: none;">
+            <label>Height (Feet &amp; Inches)</label>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem;">
+              <input type="number" id="input-ft" class="control-input" min="2" max="8" value="5" aria-label="Feet">
+              <input type="number" id="input-in" class="control-input" min="0" max="11" step="0.5" value="7" aria-label="Inches">
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="input-weight" id="lbl-weight">Weight (kg)</label>
+            <input type="number" id="input-weight" class="control-input" min="15" max="350" step="0.5" value="68">
+          </div>
+
+          <div class="field-group">
+            <label for="input-age">Age (Years — for BMR)</label>
+            <input type="number" id="input-age" class="control-input" min="15" max="100" value="28">
+          </div>
+
+          <div class="field-group">
+            <label for="select-sex">Biological Sex (BMR)</label>
+            <select id="select-sex" class="control-input">
+              <option value="male" selected>Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="select-activity">Daily Activity Level (TDEE)</label>
+            <select id="select-activity" class="control-input">
+              <option value="1.2">Sedentary (Desk job)</option>
+              <option value="1.375" selected>Light Exercise (1–3 days/wk)</option>
+              <option value="1.55">Moderate Exercise (3–5 days/wk)</option>
+              <option value="1.725">Very Active (6–7 days/wk)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="result-grid">
+          <div class="result-tile highlight">
+            <div class="result-label">Your BMI</div>
+            <div class="result-value" id="res-bmi">23.5</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label">Weight Category</div>
+            <div class="result-value" id="res-category" style="font-size: 1.35rem; color: #16A34A;">Normal Weight</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label">Healthy Weight Range</div>
+            <div class="result-value" id="res-range" style="font-size: 1.25rem;">53.5 – 72.0 kg</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label">Daily Calories (BMR / Maint)</div>
+            <div class="result-value" id="res-calories" style="font-size: 1.25rem;">1,618 / 2,224 kcal</div>
+          </div>
+        </div>
+
+        <div class="gauge-wrap">
+          <div class="gauge-labels">
+            <span>Underweight (&lt;18.5)</span>
+            <span>Normal</span>
+            <span>Overweight</span>
+            <span>Obese</span>
+          </div>
+          <div class="gauge-track">
+            <div class="gauge-pointer" id="gauge-pointer" style="left: 44%;"></div>
+          </div>
+          <div id="bmi-note" style="font-size: 0.86rem; color: var(--text-muted); margin-top: 0.4rem;"></div>
+        </div>
+      </div>
+
+      <!-- AdSense Unit -->
+      <div style="margin: 2rem 0; text-align: center;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6672302762343789"
+             data-ad-slot="auto"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="seo-section">
+        <h2>WHO Global vs Asian / Indian BMI Categories</h2>
+        <p>Body Mass Index provides a fast height-for-weight screening index. Because South Asian health bodies use lower risk cutoffs than standard global guidelines, switching standards above updates your category and target weight range automatically:</p>
+        <div style="overflow-x: auto;">
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>WHO Global BMI Range</th>
+                <th>WHO Asian / Indian Range</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Underweight</strong></td><td>Below 18.5</td><td>Below 18.5</td></tr>
+              <tr><td><strong>Normal / Healthy Weight</strong></td><td>18.5 – 24.9</td><td>18.5 – 22.9</td></tr>
+              <tr><td><strong>Overweight</strong></td><td>25.0 – 29.9</td><td>23.0 – 24.9</td></tr>
+              <tr><td><strong>Obesity</strong></td><td>30.0 and above</td><td>25.0 and above</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="seo-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How is Body Mass Index (BMI) calculated?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              In Metric units, BMI equals weight in kilograms divided by height in meters squared (kg / m²). In Imperial units, BMI equals 703 × weight in pounds divided by height in inches squared.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Why do Indian and Asian health guidelines use lower BMI thresholds?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Clinical studies show South Asian populations carry higher visceral body fat at lower body weights compared to European populations. Therefore, Asian-Pacific guidelines classify 23.0–24.9 as Overweight and 25.0+ as Obese, instead of 25.0 and 30.0.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>What are the limitations of BMI for athletes and seniors?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              BMI does not distinguish between dense muscle mass and body fat. Muscular athletes may register as Overweight despite low body fat, while sedentary individuals can carry excess abdominal fat inside a Normal BMI range.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-section">
+        <h2>Related Calculators</h2>
+        <div class="related-grid">
+          <a href="/age-calculator/" class="related-card">
+            <strong>Exact Age Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Find exact chronological age in years, months &amp; days.</div>
+          </a>
+          <a href="/tools/calculators/unit-converter/" class="related-card">
+            <strong>Unit Converter</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Convert cm, feet, inches, kg, and pounds accurately.</div>
+          </a>
+          <a href="/tools/calculators/percentage/" class="related-card">
+            <strong>Percentage Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Track percentage weight change or calorie splits.</div>
+          </a>
+          <a href="/cgpa-to-percentage-calculator/" class="related-card">
+            <strong>CGPA to Percentage</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Convert school &amp; university CGPA cleanly.</div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo">
+          <span class="logo-mark">⚡</span>
+          <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+        </a>
+        <p>Free, privacy-first browser utilities for PDF, Image, Text, and Finance workflows.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/tools/">All Tools</a>
+        <a href="/tools/calculators/">Calculators</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/tools-registry.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="tool.js"></script>
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

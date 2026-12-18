@@ -725,6 +725,66 @@ const ECRIOX_TOOLS = [
     tags: ["sip calculator", "step up sip", "lumpsum calculator", "mutual fund returns", "wealth calculator"]
   },
   {
+    id: "income-tax-calculator",
+    name: "Income Tax Calculator India",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Compare New vs Old Regime income tax liability side-by-side with 80C, 80D, HRA, NPS, Standard Deduction & slab breakdown.",
+    route: "/income-tax-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"></rect><line x1="7" y1="9" x2="17" y2="9"></line><line x1="7" y1="13" x2="17" y2="13"></line></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["income tax calculator", "new vs old tax regime", "tax slabs", "80c 80d", "tds calculator"]
+  },
+  {
+    id: "hra-calculator",
+    name: "HRA Exemption Calculator",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Calculate tax-exempt and taxable House Rent Allowance u/s 10(13A) for Basic + DA, monthly rent paid & Metro/Non-Metro cities.",
+    route: "/hra-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["hra calculator", "hra exemption", "house rent allowance", "section 10(13a)"]
+  },
+  {
+    id: "fd-rd-calculator",
+    name: "FD & RD Maturity Calculator",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Compute Fixed Deposit and Recurring Deposit maturity amounts, quarterly compounding interest & Senior Citizen +0.50% bonus rates.",
+    route: "/fd-rd-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 3H8l-2 4h12l-2-4z"></path></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["fd calculator", "rd calculator", "fixed deposit", "recurring deposit", "senior citizen fd"]
+  },
+  {
+    id: "ppf-calculator",
+    name: "PPF Maturity Calculator",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Calculate tax-free Public Provident Fund (PPF) 15-year to 30-year maturity corpus and annual compounding interest schedule.",
+    route: "/ppf-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["ppf calculator", "public provident fund", "ppf 15 years", "eee tax free"]
+  },
+  {
+    id: "bmi-calculator",
+    name: "BMI & Ideal Weight Calculator",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Calculate Body Mass Index (BMI), healthy target weight range, BMR & daily calories in Metric (kg/cm) or US Imperial (lbs/ft-in) units.",
+    route: "/bmi-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["bmi calculator", "body mass index", "ideal weight", "bmr calorie calculator", "asian bmi"]
+  },
+  {
     id: "invoice-generator",
     name: "Invoice Generator",
     category: "calculators",
