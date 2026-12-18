@@ -413,6 +413,41 @@
           Because compression runs 100% client-side in your web browser, confidential legal documents, bank statements, and identity cards are never transmitted to any third-party server.
         </p>
 
+        <h3>Common Exam &amp; Portal PDF Size Limits</h3>
+        <div style="overflow-x: auto; margin: 1rem 0 1.5rem;">
+          <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left;">
+            <thead>
+              <tr style="border-bottom: 2px solid var(--border-color); background: var(--bg-subtle);">
+                <th style="padding: 0.65rem 0.75rem;">Portal / Application Type</th>
+                <th style="padding: 0.65rem 0.75rem;">Typical PDF Limit</th>
+                <th style="padding: 0.65rem 0.75rem;">Recommended EcrioX Preset</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid var(--border-color);">
+                <td style="padding: 0.6rem 0.75rem;">SSC CGL / CHSL / UPSC Certificates</td>
+                <td style="padding: 0.6rem 0.75rem;">20 KB – 100 KB</td>
+                <td style="padding: 0.6rem 0.75rem;">Target: Under 100 KB</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border-color);">
+                <td style="padding: 0.6rem 0.75rem;">JEE / NEET / University Admissions</td>
+                <td style="padding: 0.6rem 0.75rem;">50 KB – 200 KB</td>
+                <td style="padding: 0.6rem 0.75rem;">Target: Under 200 KB</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border-color);">
+                <td style="padding: 0.6rem 0.75rem;">Passport, Visa &amp; Job Applications</td>
+                <td style="padding: 0.6rem 0.75rem;">200 KB – 500 KB</td>
+                <td style="padding: 0.6rem 0.75rem;">Target: Under 500 KB</td>
+              </tr>
+              <tr>
+                <td style="padding: 0.6rem 0.75rem;">Multi-Page Contracts &amp; Reports</td>
+                <td style="padding: 0.6rem 0.75rem;">1 MB – 5 MB</td>
+                <td style="padding: 0.6rem 0.75rem;">Recommended / Balanced</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
         <h2>How In-Browser PDF Compression Works</h2>
         <p>
           Unlike legacy utility sites that transfer your private documents to third-party cloud servers, EcrioX executes document optimization locally on your machine using <strong>pdf-lib</strong> and Mozilla's <strong>PDF.js</strong> engine.

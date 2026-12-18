@@ -632,6 +632,36 @@
           <li><strong>Select the Correct Language:</strong> When transcribing non-English text, select the appropriate trained language model from the dropdown.</li>
         </ul>
 
+        <h3 style="margin: 1.75rem 0 0.75rem; color: var(--text-main);">Supported Image Formats &amp; Expected OCR Accuracy</h3>
+        <div style="overflow-x: auto; margin-bottom: 1.5rem;">
+          <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left;">
+            <thead>
+              <tr style="border-bottom: 2px solid var(--border-color); background: var(--bg-subtle);">
+                <th style="padding: 0.65rem 0.75rem;">Input Source</th>
+                <th style="padding: 0.65rem 0.75rem;">Format</th>
+                <th style="padding: 0.65rem 0.75rem;">Recommended Preprocessing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid var(--border-color);">
+                <td style="padding: 0.6rem 0.75rem;">Desktop / Mobile Screenshots</td>
+                <td style="padding: 0.6rem 0.75rem;">PNG, WebP</td>
+                <td style="padding: 0.6rem 0.75rem;">None needed (98–99% accuracy)</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border-color);">
+                <td style="padding: 0.6rem 0.75rem;">Printed Books &amp; Documents</td>
+                <td style="padding: 0.6rem 0.75rem;">JPG, PNG</td>
+                <td style="padding: 0.6rem 0.75rem;">Grayscale + High Contrast</td>
+              </tr>
+              <tr>
+                <td style="padding: 0.6rem 0.75rem;">Receipts, Bills &amp; Whiteboards</td>
+                <td style="padding: 0.6rem 0.75rem;">JPG, Photo</td>
+                <td style="padding: 0.6rem 0.75rem;">Binarize (B&amp;W) + Rotate upright</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
         <!-- Frequently Asked Questions -->
         <h3 style="margin: 2.5rem 0 1rem; color: var(--text-main);">Frequently Asked Questions (FAQ)</h3>
         <div class="faq-list">
