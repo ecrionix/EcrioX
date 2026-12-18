@@ -545,6 +545,30 @@ const ECRIOX_TOOLS = [
     tags: ["png to webp", "convert png to webp", "webp converter", "transparent webp", "compress png"]
   },
   {
+    id: "photo-signature-resizer",
+    name: "Photo & Signature Resizer",
+    category: "image",
+    categoryName: "Image Tools",
+    description: "Resize passport photos and handwritten signatures to exact dimensions & target KB (10KB, 20KB, 50KB, 100KB) for SSC, UPSC, NEET, PAN & visas.",
+    route: "/photo-signature-resizer/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="12" cy="10" r="3"></circle><path d="M7 21v-1a5 5 0 0 1 10 0v1"></path></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["photo resizer", "signature resizer", "20kb", "50kb", "ssc photo", "upsc photo", "passport photo", "pan photo"]
+  },
+  {
+    id: "webp-to-jpg",
+    name: "WebP to JPG & PNG Converter",
+    category: "image",
+    categoryName: "Image Tools",
+    description: "Batch convert WebP images into universal JPG or transparent PNG files locally with quality control and ZIP archive download.",
+    route: "/webp-to-jpg/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><polyline points="8 16 12 12 16 16"></polyline><line x1="12" y1="8" x2="12" y2="12"></line></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["webp to jpg", "webp to png", "convert webp", "webp converter", "batch webp"]
+  },
+  {
     id: "image-metadata-remover",
     name: "Image Metadata Viewer & Remover",
     category: "image",
@@ -663,6 +687,42 @@ const ECRIOX_TOOLS = [
     status: "available",
     popular: true,
     tags: ["gst calculator", "gst india", "reverse gst", "inclusive gst", "cgst sgst", "igst", "tax calculator"]
+  },
+  {
+    id: "cgpa-to-percentage-calculator",
+    name: "CGPA & SGPA to Percentage",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Convert CGPA and multi-semester SGPA to percentage accurately using CBSE (9.5x), VTU, Mumbai, Anna University & 4.0 GPA formulas.",
+    route: "/cgpa-to-percentage-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["cgpa to percentage", "sgpa to percentage", "cbse 9.5", "vtu cgpa", "mumbai university cgpa", "gpa calculator"]
+  },
+  {
+    id: "salary-calculator",
+    name: "In-Hand Salary & CTC Calculator",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Calculate monthly take-home pay from annual CTC after Employee/Employer EPF, Gratuity, Professional Tax & New vs Old Tax Regime.",
+    route: "/salary-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["salary calculator", "ctc to in hand", "take home salary", "new tax regime", "epf calculator"]
+  },
+  {
+    id: "sip-calculator",
+    name: "SIP & Lumpsum Calculator",
+    category: "calculators",
+    categoryName: "Calculators",
+    description: "Calculate mutual fund compounding returns with Monthly SIP, Annual Step-Up SIP, Lumpsum modes, growth charts & inflation adjustment.",
+    route: "/sip-calculator/",
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>`,
+    status: "available",
+    popular: true,
+    tags: ["sip calculator", "step up sip", "lumpsum calculator", "mutual fund returns", "wealth calculator"]
   },
   {
     id: "invoice-generator",

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo &amp; Signature Resizer (10KB–200KB) | EcrioX</title>
+  <meta name="description" content="Resize passport photos &amp; signatures to exact KB (10KB, 20KB, 50KB) &amp; dimensions for SSC, UPSC, NEET, PAN &amp; passport portals. Fast &amp; 100% private.">
+  <meta name="keywords" content="photo and signature resizer, resize photo to 20kb, photo resizer 50kb, ssc photo signature resizer, passport photo kb converter, signature size reducer 10kb, upsc neet photo resizer">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ecriox.com/photo-signature-resizer/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Photo &amp; Signature Resizer (10KB–200KB) | EcrioX">
+  <meta property="og:description" content="Resize passport photos and signatures to exact KB limits and dimensions for SSC, UPSC, NEET, JEE, PAN, and visa applications in your browser.">
+  <meta property="og:url" content="https://ecriox.com/photo-signature-resizer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EcrioX">
+  <meta property="og:image" content="https://ecriox.com/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Photo &amp; Signature Resizer (10KB–200KB) | EcrioX">
+  <meta name="twitter:description" content="Compress and resize exam photos and signatures to exact KB and cm/px specs locally in your browser.">
+  <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PQFRBJ9F');</script>
+
+  <!-- JSON-LD WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "EcrioX Photo & Signature Resizer",
+    "url": "https://ecriox.com/photo-signature-resizer/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Resize exam photos and signatures to exact target KB (10KB to 500KB)",
+      "Built-in presets for SSC, UPSC, NEET, JEE, PAN Card, and Passport photos",
+      "Automatic JPEG DPI header embedding (200 DPI / 300 DPI)",
+      "Optional signature background whitening and ink contrast enhancement",
+      "100% client-side browser Canvas processing with zero server uploads"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ecriox.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Image Tools",
+        "item": "https://ecriox.com/tools/image/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Photo & Signature Resizer",
+        "item": "https://ecriox.com/photo-signature-resizer/"
+      }
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does this tool compress a photo or signature to an exact KB size?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Once your image is drawn to your exact width and height on an HTML5 Canvas, EcrioX runs a multi-step binary search across JPEG encoding quality to reach just under your target KB limit while keeping maximum sharpness."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are my passport photos and signatures uploaded to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Every resize, crop, contrast adjustment, and KB compression runs 100% locally inside your web browser. Your personal photos and handwritten signatures never leave your device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which preset should I choose for SSC, UPSC, NEET, or PAN Card forms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Select your target exam preset directly above the settings panel. Each preset fills the standard pixel dimensions, target KB cap, and 300 DPI metadata—though you should always double-check the latest official notification PDF for portal-specific rules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I make a phone-photographed signature look clean on white paper?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Enable the Signature Clean Background toggle in the settings grid. It removes greyish shadows from paper scans and deepens dark blue or black ink strokes for clear portal verification."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Anti-FOUT Theme Script -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("ecriox_theme_preference");
+      const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (systemDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6672302762343789" crossorigin="anonymous"></script>
+
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+
+  <style>
+    .resizer-layout {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    .main-tool-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .preset-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .preset-pill {
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .preset-pill:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+    }
+    .preset-pill.active {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #ffffff;
+    }
+    .drop-zone {
+      border: 2px dashed var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      background: var(--bg-subtle);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .drop-zone:hover, .drop-zone.drag-over {
+      border-color: var(--color-primary);
+      background: var(--color-primary-light);
+    }
+    .settings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding: 1.25rem;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+    }
+    .setting-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .setting-item label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .kb-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.25rem;
+    }
+    .kb-chip {
+      padding: 0.3rem 0.65rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-main);
+      cursor: pointer;
+    }
+    .kb-chip.active {
+      background: var(--color-primary-light);
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+    }
+    .workspace-preview {
+      display: none;
+      margin-top: 1.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--border-color);
+    }
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .preview-box {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .preview-box-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-bottom: 0.75rem;
+    }
+    .preview-img-wrap {
+      width: 100%;
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: repeating-conic-gradient(var(--bg-surface) 0% 25%, var(--bg-subtle) 0% 50%) 50% / 16px 16px;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      margin-bottom: 0.75rem;
+    }
+    .preview-img-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.3rem 0.7rem;
+      border-radius: var(--radius-full);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+    }
+    .stat-pill.success {
+      background: rgba(22, 163, 74, 0.12);
+      border-color: rgba(22, 163, 74, 0.35);
+      color: #16A34A;
+    }
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      justify-content: center;
+      margin-top: 1.5rem;
+    }
+    .seo-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      margin: 2.5rem 0;
+    }
+    .seo-section h2 { margin-bottom: 1rem; color: var(--text-main); }
+    .seo-section h3 { margin: 1.25rem 0 0.5rem; color: var(--text-main); }
+    .seo-section p, .seo-section li { color: var(--text-muted); line-height: 1.7; margin-bottom: 0.75rem; }
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-top: 1rem;
+    }
+    .spec-table th, .spec-table td {
+      padding: 0.75rem 0.85rem;
+      border-bottom: 1px solid var(--border-color);
+      text-align: left;
+      color: var(--text-main);
+    }
+    .spec-table th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .faq-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+    .faq-item { border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; background: var(--bg-surface); }
+    .faq-question { padding: 1.15rem 1.25rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-surface); border: none; width: 100%; text-align: left; color: var(--text-main); font-size: 1rem; }
+    .faq-answer { padding: 0 1.25rem 1.15rem; color: var(--text-muted); line-height: 1.6; display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-icon { transition: transform 0.2s ease; flex-shrink: 0; }
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    .related-card {
+      display: block;
+      padding: 1.15rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      text-decoration: none;
+      color: var(--text-main);
+      transition: var(--transition);
+    }
+    .related-card:hover {
+      border-color: var(--color-primary);
+      transform: translateY(-2px);
+    }
+    @media (max-width: 640px) {
+      .main-tool-card { padding: 1.25rem; }
+      .seo-section { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQFRBJ9F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="/" class="brand-logo" aria-label="EcrioX Home">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/tools/" class="nav-link active">All Tools</a>
+        <a href="/tools/image/" class="nav-link">Image Tools</a>
+        <a href="/tools/pdf/" class="nav-link">PDF Tools</a>
+        <a href="/tools/calculators/" class="nav-link">Calculators</a>
+        <a href="/categories/" class="nav-link">Categories</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container" style="padding-top: 2rem; padding-bottom: 4rem;">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 1.5rem;">
+      <a href="/">Home</a>
+      <span class="bc-sep">/</span>
+      <a href="/tools/image/">Image Tools</a>
+      <span class="bc-sep">/</span>
+      <span class="bc-current">Photo &amp; Signature Resizer</span>
+    </nav>
+
+    <div class="resizer-layout">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="badge" style="background: var(--color-primary-light); color: var(--color-primary); font-weight: 700; margin-bottom: 0.75rem; display: inline-block;">EXAM &amp; PASSPORT READY • EXACT KB TARGET</span>
+        <h1 style="font-size: clamp(1.9rem, 4vw, 2.7rem); font-weight: 800; color: var(--text-main); margin-bottom: 0.75rem; letter-spacing: -0.02em;">Photo &amp; Signature Resizer Online</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 700px; margin: 0 auto;">
+          Resize passport photos and handwritten signatures to exact pixel dimensions and target KB sizes (10KB, 20KB, 50KB, 100KB) for SSC, UPSC, NEET, JEE, PAN, and visa applications.
+        </p>
+      </div>
+
+      <div class="main-tool-card">
+        <div style="margin-bottom: 0.75rem; font-size: 0.85rem; font-weight: 700; color: var(--text-subtle); text-transform: uppercase; letter-spacing: 0.04em;">
+          1. Select Exam / Portal Preset (Optional)
+        </div>
+        <div class="preset-pills" id="preset-pills">
+          <button type="button" class="preset-pill active" data-preset="passport">Passport Photo (3.5×4.5 cm • 50KB)</button>
+          <button type="button" class="preset-pill" data-preset="ssc-photo">SSC Photo (350×450 • 45KB)</button>
+          <button type="button" class="preset-pill" data-preset="ssc-sign">SSC Signature (400×200 • 18KB)</button>
+          <button type="button" class="preset-pill" data-preset="upsc-photo">UPSC Photo (350×350 • 100KB)</button>
+          <button type="button" class="preset-pill" data-preset="neet-photo">NEET / JEE Photo (413×531 • 100KB)</button>
+          <button type="button" class="preset-pill" data-preset="pan-photo">PAN Photo (213×213 • 45KB)</button>
+          <button type="button" class="preset-pill" data-preset="pan-sign">PAN Signature (400×200 • 45KB)</button>
+          <button type="button" class="preset-pill" data-preset="custom">Custom Size</button>
+        </div>
+
+        <div class="drop-zone" id="drop-zone">
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--color-primary); margin-bottom: 0.65rem;"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          <h2 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 0.35rem; color: var(--text-main);">Drop your Photo or Signature here</h2>
+          <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 1.15rem;">Supports JPG, PNG, WebP, BMP. Processed locally inside your browser.</p>
+          <label class="btn btn-primary" style="cursor: pointer; display: inline-block;">
+            <span>Select Image File</span>
+            <input type="file" id="file-input" accept="image/*" style="display: none;">
+          </label>
+        </div>
+
+        <div class="settings-grid">
+          <div class="setting-item">
+            <label for="input-width">Width (px)</label>
+            <input type="number" id="input-width" class="control-input" min="20" max="4000" value="413">
+          </div>
+          <div class="setting-item">
+            <label for="input-height">Height (px)</label>
+            <input type="number" id="input-height" class="control-input" min="20" max="4000" value="531">
+          </div>
+          <div class="setting-item">
+            <label for="input-target-kb">Max Target Size (KB)</label>
+            <input type="number" id="input-target-kb" class="control-input" min="5" max="5000" value="50">
+            <div class="kb-chips">
+              <button type="button" class="kb-chip" data-kb="10">10KB</button>
+              <button type="button" class="kb-chip" data-kb="20">20KB</button>
+              <button type="button" class="kb-chip active" data-kb="50">50KB</button>
+              <button type="button" class="kb-chip" data-kb="100">100KB</button>
+              <button type="button" class="kb-chip" data-kb="200">200KB</button>
+            </div>
+          </div>
+          <div class="setting-item">
+            <label for="select-fit">Crop / Fit Mode</label>
+            <select id="select-fit" class="control-input">
+              <option value="cover" selected>Auto-Crop Center (No Stretch)</option>
+              <option value="contain">Fit Whole Image (White Pad)</option>
+              <option value="stretch">Exact Stretch to Dimensions</option>
+            </select>
+          </div>
+          <div class="setting-item">
+            <label for="select-format">Output Format &amp; DPI</label>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.45rem;">
+              <select id="select-format" class="control-input">
+                <option value="image/jpeg" selected>JPG</option>
+                <option value="image/png">PNG</option>
+              </select>
+              <select id="select-dpi" class="control-input" title="Embedded JFIF DPI Metadata">
+                <option value="300" selected>300 DPI</option>
+                <option value="200">200 DPI</option>
+                <option value="600">600 DPI</option>
+              </select>
+            </div>
+          </div>
+          <div class="setting-item" style="justify-content: center;">
+            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; margin-top: 0.65rem;">
+              <input type="checkbox" id="chk-sign-boost" style="width: 16px; height: 16px; accent-color: var(--color-primary);">
+              <span>Clean White Signature Paper</span>
+            </label>
+            <span style="font-size: 0.76rem; color: var(--text-subtle);">Removes paper shadow &amp; sharpens ink</span>
+          </div>
+        </div>
+
+        <div id="status-banner" style="display: none; margin-top: 1rem; padding: 0.75rem 1rem; border-radius: var(--radius-md); font-size: 0.9rem; font-weight: 600;"></div>
+
+        <div class="workspace-preview" id="workspace-preview">
+          <div class="preview-grid">
+            <div class="preview-box">
+              <div class="preview-box-title">Original Image</div>
+              <div class="preview-img-wrap">
+                <img id="img-original" alt="Original uploaded photo preview">
+              </div>
+              <div id="meta-original" class="stat-pill">—</div>
+            </div>
+            <div class="preview-box">
+              <div class="preview-box-title">Resized Output</div>
+              <div class="preview-img-wrap">
+                <img id="img-output" alt="Resized compressed photo preview">
+              </div>
+              <div id="meta-output" class="stat-pill success">—</div>
+            </div>
+          </div>
+
+          <div class="action-bar">
+            <button type="button" id="btn-reprocess" class="btn btn-secondary">Apply Updated Settings</button>
+            <a id="btn-download" class="btn btn-primary" download="ecriox-resized-photo.jpg" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
+              <span>Download Resized Image</span>
+            </a>
+            <button type="button" id="btn-reset" class="btn btn-secondary">Upload Another</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- AdSense Unit -->
+      <div style="margin: 2rem 0; text-align: center;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6672302762343789"
+             data-ad-slot="auto"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <!-- Reference Table & Guide -->
+      <section class="seo-section">
+        <h2>Official Photo &amp; Signature Size Specifications (Quick Reference)</h2>
+        <p>Government recruitment, entrance exam, and passport portals enforce strict dimension, DPI, and KB size caps. Use the table below as a baseline, and always verify against the current year's official instructions.</p>
+        <div style="overflow-x: auto;">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Exam / Portal</th>
+                <th>Photo Dimensions</th>
+                <th>Photo Max Size</th>
+                <th>Signature Dimensions</th>
+                <th>Signature Size</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>SSC (CGL, CHSL, GD, MTS)</strong></td>
+                <td>3.5 × 4.5 cm (350×450 px)</td>
+                <td>20 KB – 50 KB (JPG)</td>
+                <td>4.0 × 2.0 cm (400×200 px)</td>
+                <td>10 KB – 20 KB (JPG)</td>
+              </tr>
+              <tr>
+                <td><strong>UPSC (CSE, NDA, CDS)</strong></td>
+                <td>350×350 to 1000×1000 px</td>
+                <td>20 KB – 300 KB (JPG)</td>
+                <td>350×350 to 1000×1000 px</td>
+                <td>20 KB – 300 KB (JPG)</td>
+              </tr>
+              <tr>
+                <td><strong>NEET UG &amp; JEE Main</strong></td>
+                <td>Passport (3.5×4.5 cm)</td>
+                <td>10 KB – 200 KB (JPG)</td>
+                <td>4.0 × 1.5 cm approx.</td>
+                <td>4 KB – 30 KB (JPG)</td>
+              </tr>
+              <tr>
+                <td><strong>PAN Card (NSDL / UTIITSL)</strong></td>
+                <td>213 × 213 px (300 DPI)</td>
+                <td>Max 50 KB (JPG)</td>
+                <td>400 × 200 px (600 DPI)</td>
+                <td>Max 60 KB (JPG)</td>
+              </tr>
+              <tr>
+                <td><strong>Indian / Schengen Passport</strong></td>
+                <td>3.5 × 4.5 cm (413×531 px)</td>
+                <td>20 KB – 100 KB (JPG)</td>
+                <td>Signed white box</td>
+                <td>10 KB – 50 KB (JPG)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>How to Resize Photos &amp; Signatures Without Losing Clarity</h3>
+        <ol style="padding-left: 1.25rem;">
+          <li><strong>Pick a Preset or Enter Dimensions:</strong> Choose SSC, UPSC, NEET, PAN, or Passport above, or type exact pixel width and height.</li>
+          <li><strong>Set Target File Size in KB:</strong> Click 10KB, 20KB, 50KB, 100KB, or enter a custom limit matching your form upload box.</li>
+          <li><strong>Choose Fit Mode &amp; Clean Signature:</strong> Keep <em>Auto-Crop Center</em> for portraits so faces never stretch, and enable <em>Clean White Signature Paper</em> when uploading mobile-captured handwritten signatures.</li>
+          <li><strong>Download Instantly:</strong> EcrioX binary-searches optimal JPEG encoding and embeds 300 DPI headers completely offline in your browser.</li>
+        </ol>
+      </section>
+
+      <section class="seo-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How does this tool compress a photo or signature to an exact KB size?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Once your image is drawn to your exact width and height on an HTML5 Canvas, EcrioX runs a multi-step binary search across JPEG encoding quality to reach just under your target KB limit while keeping maximum sharpness.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Are my passport photos and signatures uploaded to a server?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              No. Every resize, crop, contrast adjustment, and KB compression runs 100% locally inside your web browser. Your personal photos and handwritten signatures never leave your device.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Which preset should I choose for SSC, UPSC, NEET, or PAN Card forms?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Select your target exam preset directly above the settings panel. Each preset fills the standard pixel dimensions, target KB cap, and 300 DPI metadata—though you should always double-check the latest official notification PDF for portal-specific rules.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How do I make a phone-photographed signature look clean on white paper?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Enable the Clean White Signature Paper toggle in the settings grid. It removes greyish shadows from paper scans and deepens dark blue or black ink strokes for clear portal verification.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-section">
+        <h2>Related Image &amp; Document Tools</h2>
+        <div class="related-grid">
+          <a href="/image-resizer/" class="related-card">
+            <strong>Image Resizer</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Scale images by pixel dimensions or percentage.</div>
+          </a>
+          <a href="/tools/image-compressor/" class="related-card">
+            <strong>Image Compressor</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Reduce JPG, PNG &amp; WebP sizes visually.</div>
+          </a>
+          <a href="/webp-to-jpg/" class="related-card">
+            <strong>WebP to JPG Converter</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Convert modern WebP photos to universal JPG/PNG.</div>
+          </a>
+          <a href="/jpg-to-pdf/" class="related-card">
+            <strong>JPG to PDF Converter</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Combine scanned documents into a clean PDF.</div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo">
+          <span class="logo-mark">⚡</span>
+          <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+        </a>
+        <p>Free, privacy-first browser utilities for PDF, Image, Text, and Finance workflows.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/tools/">All Tools</a>
+        <a href="/tools/image/">Image Tools</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/tools-registry.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="tool.js"></script>
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

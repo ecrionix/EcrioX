@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA &amp; SGPA to Percentage Calculator Online | EcrioX</title>
+  <meta name="description" content="Convert CGPA &amp; SGPA to percentage cleanly using CBSE (×9.5), VTU, Mumbai University, Anna University &amp; 4.0 GPA formulas. Includes multi-semester SGPA mode.">
+  <meta name="keywords" content="cgpa to percentage calculator, sgpa to percentage, cgpa to percentage cbse 9.5, vtu cgpa to percentage, mumbai university cgpa to percentage, percentage to cgpa calculator, 4.0 gpa converter">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ecriox.com/cgpa-to-percentage-calculator/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CGPA &amp; SGPA to Percentage Calculator Online | EcrioX">
+  <meta property="og:description" content="Convert CGPA or multi-semester SGPA to percentage accurately with presets for CBSE, VTU, Mumbai University, Anna University, SPPU, KTU, and 4.0 GPA.">
+  <meta property="og:url" content="https://ecriox.com/cgpa-to-percentage-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EcrioX">
+  <meta property="og:image" content="https://ecriox.com/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CGPA &amp; SGPA to Percentage Calculator Online | EcrioX">
+  <meta name="twitter:description" content="Instant CGPA, SGPA, and 4.0 GPA to percentage converter with official Indian &amp; international university formulas.">
+  <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PQFRBJ9F');</script>
+
+  <!-- JSON-LD WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "EcrioX CGPA & SGPA to Percentage Calculator",
+    "url": "https://ecriox.com/cgpa-to-percentage-calculator/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "CGPA to Percentage and reverse Percentage to CGPA calculator",
+      "Presets for CBSE (9.5x), VTU, Mumbai University, Anna University, SPPU, KTU, and 4.0 GPA",
+      "Multi-semester credit-weighted SGPA to CGPA calculator",
+      "University formula reference table and classification grade scale"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ecriox.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Calculators",
+        "item": "https://ecriox.com/tools/calculators/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "CGPA to Percentage Calculator",
+        "item": "https://ecriox.com/cgpa-to-percentage-calculator/"
+      }
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert CBSE CGPA to percentage?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Under CBSE rules, multiply your CGPA on the 10-point scale by 9.5. For example, a 8.4 CGPA equals 8.4 × 9.5 = 79.80%."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do VTU, Mumbai University, and Anna University use different formulas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each Indian university Board of Studies defines its own conversion rule based on how internal grades map to letter tiers. VTU uses (CGPA - 0.75) × 10, Mumbai University CBCS commonly uses (7.1 × CGPA) + 11, while Anna University and UGC 10-point standards typically multiply by 10."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is SGPA combined across multiple semesters into CGPA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If every semester carries equal credits, CGPA is the simple arithmetic average of all semester SGPAs. When semesters carry different credit loads, use the Credit-Weighted SGPA mode so higher-credit terms carry their exact weight: CGPA = Sum(SGPA × Credits) / Total Credits."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Anti-FOUT Theme Script -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("ecriox_theme_preference");
+      const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (systemDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6672302762343789" crossorigin="anonymous"></script>
+
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+
+  <style>
+    .calculator-layout { max-width: 960px; margin: 0 auto; }
+    .main-tool-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 1.5rem;
+    }
+    .mode-tab {
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .mode-tab.active {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #ffffff;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .field-group { display: flex; flex-direction: column; gap: 0.45rem; }
+    .field-group label { font-size: 0.88rem; font-weight: 700; color: var(--text-main); }
+    .result-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+    .result-tile {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+    }
+    .result-tile.highlight {
+      background: var(--color-primary-light);
+      border-color: var(--color-primary-border);
+    }
+    .result-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-bottom: 0.35rem;
+    }
+    .result-value {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .result-tile.highlight .result-value { color: var(--color-primary); }
+    .sem-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr auto;
+      gap: 0.65rem;
+      align-items: center;
+      margin-bottom: 0.65rem;
+    }
+    .seo-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      margin: 2.5rem 0;
+    }
+    .seo-section h2 { margin-bottom: 1rem; color: var(--text-main); }
+    .seo-section p, .seo-section li { color: var(--text-muted); line-height: 1.7; margin-bottom: 0.75rem; }
+    .ref-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 1rem; }
+    .ref-table th, .ref-table td {
+      padding: 0.75rem 0.85rem;
+      border-bottom: 1px solid var(--border-color);
+      text-align: left;
+      color: var(--text-main);
+    }
+    .ref-table th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+    }
+    .faq-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+    .faq-item { border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; background: var(--bg-surface); }
+    .faq-question { padding: 1.15rem 1.25rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-surface); border: none; width: 100%; text-align: left; color: var(--text-main); font-size: 1rem; }
+    .faq-answer { padding: 0 1.25rem 1.15rem; color: var(--text-muted); line-height: 1.6; display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-icon { transition: transform 0.2s ease; flex-shrink: 0; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .related-card {
+      display: block; padding: 1.15rem; border: 1px solid var(--border-color); border-radius: var(--radius-md);
+      background: var(--bg-subtle); text-decoration: none; color: var(--text-main); transition: var(--transition);
+    }
+    .related-card:hover { border-color: var(--color-primary); transform: translateY(-2px); }
+    @media (max-width: 640px) {
+      .main-tool-card { padding: 1.25rem; }
+      .seo-section { padding: 1.5rem 1.25rem; }
+      .sem-row { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQFRBJ9F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="/" class="brand-logo" aria-label="EcrioX Home">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/tools/" class="nav-link active">All Tools</a>
+        <a href="/tools/image/" class="nav-link">Image Tools</a>
+        <a href="/tools/pdf/" class="nav-link">PDF Tools</a>
+        <a href="/tools/calculators/" class="nav-link">Calculators</a>
+        <a href="/categories/" class="nav-link">Categories</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container" style="padding-top: 2rem; padding-bottom: 4rem;">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 1.5rem;">
+      <a href="/">Home</a>
+      <span class="bc-sep">/</span>
+      <a href="/tools/calculators/">Calculators</a>
+      <span class="bc-sep">/</span>
+      <span class="bc-current">CGPA to Percentage Calculator</span>
+    </nav>
+
+    <div class="calculator-layout">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="badge" style="background: var(--color-primary-light); color: var(--color-primary); font-weight: 700; margin-bottom: 0.75rem; display: inline-block;">CBSE • VTU • ANNA • MUMBAI • 4.0 GPA</span>
+        <h1 style="font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; color: var(--text-main); margin-bottom: 0.75rem; letter-spacing: -0.02em;">CGPA &amp; SGPA to Percentage Calculator</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 680px; margin: 0 auto;">
+          Convert CGPA to percentage, percentage back to CGPA, or compute your overall credit-weighted CGPA across multiple semester SGPAs cleanly.
+        </p>
+      </div>
+
+      <div class="main-tool-card">
+        <div class="mode-tabs" id="mode-tabs">
+          <button type="button" class="mode-tab active" data-mode="cgpa-to-pct">CGPA → Percentage</button>
+          <button type="button" class="mode-tab" data-mode="pct-to-cgpa">Percentage → CGPA</button>
+          <button type="button" class="mode-tab" data-mode="sgpa-to-cgpa">Multi-Semester SGPA</button>
+        </div>
+
+        <div class="form-grid">
+          <div class="field-group">
+            <label for="university-select">University / Board Formula</label>
+            <select id="university-select" class="control-input">
+              <option value="cbse" selected>CBSE / AICTE Standard (CGPA × 9.5)</option>
+              <option value="ten">UGC / Anna Univ / AKTU (CGPA × 10)</option>
+              <option value="vtu">VTU Belagavi ((CGPA − 0.75) × 10)</option>
+              <option value="mumbai">Mumbai Univ CBCS (7.1 × CGPA + 11)</option>
+              <option value="sppu">SPPU Pune (CGPA × 8.9)</option>
+              <option value="ktu">KTU Kerala ((CGPA − 0.5) × 10)</option>
+              <option value="us4">US / 4.0 GPA Scale ((GPA / 4) × 100)</option>
+            </select>
+          </div>
+
+          <div class="field-group" id="single-input-group">
+            <label for="primary-input" id="primary-label">Enter Your CGPA (0.0 – 10.0)</label>
+            <input type="number" id="primary-input" class="control-input" step="0.01" min="0" max="10" value="8.5">
+          </div>
+        </div>
+
+        <!-- Multi-semester SGPA builder -->
+        <div id="sgpa-panel" style="display: none; margin-bottom: 1.5rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+            <strong style="font-size: 0.92rem; color: var(--text-main);">Semester Grades &amp; Credits</strong>
+            <button type="button" id="btn-add-sem" class="btn btn-secondary" style="padding: 0.4rem 0.85rem; font-size: 0.85rem;">+ Add Semester</button>
+          </div>
+          <div id="sem-list"></div>
+        </div>
+
+        <div class="result-grid">
+          <div class="result-tile highlight">
+            <div class="result-label" id="res-primary-label">Equivalent Percentage</div>
+            <div class="result-value" id="res-primary-val">80.75%</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label" id="res-secondary-label">Normalized CGPA</div>
+            <div class="result-value" id="res-secondary-val">8.50</div>
+          </div>
+          <div class="result-tile">
+            <div class="result-label">Academic Classification</div>
+            <div class="result-value" id="res-division" style="font-size: 1.25rem; line-height: 1.35;">First Class with Distinction</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
+          <div id="formula-caption" style="font-size: 0.88rem; color: var(--text-muted);">
+            Applied formula: <code>Percentage = 8.50 × 9.5 = 80.75%</code>
+          </div>
+          <button type="button" id="btn-copy-summary" class="btn btn-secondary" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">Copy Result</button>
+        </div>
+      </div>
+
+      <!-- AdSense Unit -->
+      <div style="margin: 2rem 0; text-align: center;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6672302762343789"
+             data-ad-slot="auto"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="seo-section">
+        <h2>Official CGPA to Percentage Conversion Formulas by University</h2>
+        <p>Universities and school boards use distinct conversion multipliers on transcript evaluations and campus placement forms. Below is the quick conversion matrix used across India and international grading systems:</p>
+        <div style="overflow-x: auto;">
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Board / University</th>
+                <th>Scale</th>
+                <th>CGPA → Percentage Formula</th>
+                <th>Example (8.0 CGPA)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CBSE / AICTE Standard</strong></td>
+                <td>10.0</td>
+                <td><code>CGPA × 9.5</code></td>
+                <td>76.00%</td>
+              </tr>
+              <tr>
+                <td><strong>Anna University / AKTU / DU</strong></td>
+                <td>10.0</td>
+                <td><code>CGPA × 10</code></td>
+                <td>80.00%</td>
+              </tr>
+              <tr>
+                <td><strong>VTU (Visvesvaraya Technological Univ.)</strong></td>
+                <td>10.0</td>
+                <td><code>(CGPA − 0.75) × 10</code></td>
+                <td>72.50%</td>
+              </tr>
+              <tr>
+                <td><strong>Mumbai University (CBCS)</strong></td>
+                <td>10.0</td>
+                <td><code>(7.1 × CGPA) + 11</code></td>
+                <td>67.80%</td>
+              </tr>
+              <tr>
+                <td><strong>SPPU (Savitribai Phule Pune Univ.)</strong></td>
+                <td>10.0</td>
+                <td><code>CGPA × 8.9</code></td>
+                <td>71.20%</td>
+              </tr>
+              <tr>
+                <td><strong>KTU (APJ Abdul Kalam Tech Univ.)</strong></td>
+                <td>10.0</td>
+                <td><code>(CGPA − 0.5) × 10</code></td>
+                <td>75.00%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="seo-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How do I convert CBSE CGPA to percentage?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Under CBSE rules, multiply your CGPA on the 10-point scale by 9.5. For example, a 8.4 CGPA equals 8.4 × 9.5 = 79.80%.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Why do VTU, Mumbai University, and Anna University use different formulas?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Each Indian university Board of Studies defines its own conversion rule based on how internal grades map to letter tiers. VTU uses (CGPA - 0.75) × 10, Mumbai University CBCS commonly uses (7.1 × CGPA) + 11, while Anna University and UGC 10-point standards typically multiply by 10.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How is SGPA combined across multiple semesters into CGPA?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              If every semester carries equal credits, CGPA is the simple arithmetic average of all semester SGPAs. When semesters carry different credit loads, use the Credit-Weighted SGPA mode so higher-credit terms carry their exact weight: CGPA = Sum(SGPA × Credits) / Total Credits.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-section">
+        <h2>Related Calculators</h2>
+        <div class="related-grid">
+          <a href="/tools/calculators/percentage/" class="related-card">
+            <strong>Percentage Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Calculate marks, discounts &amp; percent change.</div>
+          </a>
+          <a href="/salary-calculator/" class="related-card">
+            <strong>In-Hand Salary Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Estimate monthly take-home pay from CTC.</div>
+          </a>
+          <a href="/sip-calculator/" class="related-card">
+            <strong>SIP &amp; Lumpsum Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Plan long-term mutual fund compounding.</div>
+          </a>
+          <a href="/age-calculator/" class="related-card">
+            <strong>Age Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Check exact exam eligibility age in years/days.</div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo">
+          <span class="logo-mark">⚡</span>
+          <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+        </a>
+        <p>Free, privacy-first browser utilities for PDF, Image, Text, and Finance workflows.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/tools/">All Tools</a>
+        <a href="/tools/calculators/">Calculators</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/tools-registry.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="tool.js"></script>
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

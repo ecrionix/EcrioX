@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIP, Step-Up SIP &amp; Lumpsum Calculator | EcrioX</title>
+  <meta name="description" content="Calculate mutual fund returns cleanly with our SIP, Step-Up SIP &amp; Lumpsum Calculator. View wealth growth charts, inflation-adjusted value &amp; annual schedules.">
+  <meta name="keywords" content="sip calculator, step up sip calculator, lumpsum calculator, mutual fund return calculator, monthly sip wealth calculator, swp compounding">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ecriox.com/sip-calculator/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SIP, Step-Up SIP &amp; Lumpsum Calculator | EcrioX">
+  <meta property="og:description" content="Project mutual fund wealth with Monthly SIP, Annual Step-Up SIP, and Lumpsum modes, interactive Canvas growth chart, and year-by-year table.">
+  <meta property="og:url" content="https://ecriox.com/sip-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EcrioX">
+  <meta property="og:image" content="https://ecriox.com/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SIP, Step-Up SIP &amp; Lumpsum Calculator | EcrioX">
+  <meta name="twitter:description" content="Interactive SIP, Step-Up SIP, and Lumpsum calculator with compounding schedule and real-time growth chart.">
+  <meta name="twitter:image" content="https://ecriox.com/og-banner.png">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PQFRBJ9F');</script>
+
+  <!-- JSON-LD WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "EcrioX SIP, Step-Up SIP & Lumpsum Calculator",
+    "url": "https://ecriox.com/sip-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Monthly SIP, Annual Step-Up SIP, and Lumpsum investment modes",
+      "Real-time HTML5 Canvas wealth compounding chart",
+      "Optional inflation adjustment for today's purchasing power value",
+      "Year-by-year investment and interest earned schedule"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ecriox.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Calculators",
+        "item": "https://ecriox.com/tools/calculators/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "SIP Calculator",
+        "item": "https://ecriox.com/sip-calculator/"
+      }
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What formula is used to calculate Monthly SIP returns?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Standard monthly SIP compounding assumes deposits at the start of each month: M = P × [((1 + r)^n − 1) / r] × (1 + r), where P is the monthly SIP, r is the monthly rate (annual rate / 12 / 100), and n is total months."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much extra wealth does a 10% Annual Step-Up SIP generate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Increasing your monthly SIP by just 10% each year aligned with salary hikes dramatically accelerates compounding. Over 15 to 20 years at 12% returns, a 10% Step-Up SIP frequently produces nearly double the final corpus of a flat SIP."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why include an inflation rate toggle in a mutual fund SIP calculator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A ₹1 Crore corpus 20 years from now will buy significantly less than ₹1 Crore buys today. Setting an inflation rate (such as 6%) reveals the real inflation-adjusted purchasing power in today's money."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Anti-FOUT Theme Script -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("ecriox_theme_preference");
+      const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (systemDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6672302762343789" crossorigin="anonymous"></script>
+
+  <!-- Preconnect & Async Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+
+  <style>
+    .calculator-layout { max-width: 1000px; margin: 0 auto; }
+    .main-tool-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 1.5rem;
+    }
+    .mode-tab {
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .mode-tab.active {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #ffffff;
+    }
+    .calc-split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.75rem;
+      align-items: start;
+    }
+    .slider-block {
+      margin-bottom: 1.25rem;
+    }
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.45rem;
+      gap: 0.5rem;
+    }
+    .slider-header label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .slider-num {
+      width: 125px;
+      text-align: right;
+      font-weight: 700;
+    }
+    .range-input {
+      width: 100%;
+      accent-color: var(--color-primary);
+      cursor: pointer;
+    }
+    .result-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .result-tile {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.1rem;
+    }
+    .result-tile.highlight {
+      background: var(--color-primary-light);
+      border-color: var(--color-primary-border);
+    }
+    .result-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-bottom: 0.3rem;
+    }
+    .result-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .result-tile.highlight .result-value { color: var(--color-primary); }
+    .chart-wrap {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+    .chart-legend {
+      display: flex;
+      justify-content: center;
+      gap: 1.25rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 0.6rem;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 0.35rem;
+    }
+    #sip-chart {
+      width: 100%;
+      height: 230px;
+      display: block;
+    }
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.25rem;
+      font-size: 0.88rem;
+    }
+    .schedule-table th, .schedule-table td {
+      padding: 0.68rem 0.65rem;
+      border-bottom: 1px solid var(--border-color);
+      text-align: right;
+      color: var(--text-main);
+    }
+    .schedule-table th:first-child, .schedule-table td:first-child { text-align: left; }
+    .schedule-table th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+    }
+    .seo-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      margin: 2.5rem 0;
+    }
+    .seo-section h2 { margin-bottom: 1rem; color: var(--text-main); }
+    .seo-section p, .seo-section li { color: var(--text-muted); line-height: 1.7; margin-bottom: 0.75rem; }
+    .faq-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+    .faq-item { border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; background: var(--bg-surface); }
+    .faq-question { padding: 1.15rem 1.25rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-surface); border: none; width: 100%; text-align: left; color: var(--text-main); font-size: 1rem; }
+    .faq-answer { padding: 0 1.25rem 1.15rem; color: var(--text-muted); line-height: 1.6; display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-icon { transition: transform 0.2s ease; flex-shrink: 0; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .related-card {
+      display: block; padding: 1.15rem; border: 1px solid var(--border-color); border-radius: var(--radius-md);
+      background: var(--bg-subtle); text-decoration: none; color: var(--text-main); transition: var(--transition);
+    }
+    .related-card:hover { border-color: var(--color-primary); transform: translateY(-2px); }
+    @media (max-width: 640px) {
+      .main-tool-card { padding: 1.25rem; }
+      .seo-section { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQFRBJ9F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="/" class="brand-logo" aria-label="EcrioX Home">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/tools/" class="nav-link active">All Tools</a>
+        <a href="/tools/image/" class="nav-link">Image Tools</a>
+        <a href="/tools/pdf/" class="nav-link">PDF Tools</a>
+        <a href="/tools/calculators/" class="nav-link">Calculators</a>
+        <a href="/categories/" class="nav-link">Categories</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main container" style="padding-top: 2rem; padding-bottom: 4rem;">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 1.5rem;">
+      <a href="/">Home</a>
+      <span class="bc-sep">/</span>
+      <a href="/tools/calculators/">Calculators</a>
+      <span class="bc-sep">/</span>
+      <span class="bc-current">SIP Calculator</span>
+    </nav>
+
+    <div class="calculator-layout">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="badge" style="background: var(--color-primary-light); color: var(--color-primary); font-weight: 700; margin-bottom: 0.75rem; display: inline-block;">MUTUAL FUNDS • STEP-UP SIP • LUMPSUM</span>
+        <h1 style="font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; color: var(--text-main); margin-bottom: 0.75rem; letter-spacing: -0.02em;">SIP, Step-Up SIP &amp; Lumpsum Calculator</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 700px; margin: 0 auto;">
+          Simulate long-term mutual fund compounding with regular Monthly SIP, Annual Step-Up SIP, or Lumpsum investments, plus inflation-adjusted value and growth charts.
+        </p>
+      </div>
+
+      <div class="main-tool-card">
+        <div class="mode-tabs" id="mode-tabs">
+          <button type="button" class="mode-tab active" data-mode="sip">Monthly SIP</button>
+          <button type="button" class="mode-tab" data-mode="stepup">Step-Up SIP</button>
+          <button type="button" class="mode-tab" data-mode="lumpsum">Lumpsum</button>
+        </div>
+
+        <div class="calc-split">
+          <div>
+            <div class="slider-block">
+              <div class="slider-header">
+                <label for="num-amount" id="amount-label">Monthly SIP Amount (₹)</label>
+                <input type="number" id="num-amount" class="control-input slider-num" min="500" max="10000000" step="500" value="10000">
+              </div>
+              <input type="range" id="range-amount" class="range-input" min="500" max="200000" step="500" value="10000">
+            </div>
+
+            <div class="slider-block" id="stepup-block" style="display: none;">
+              <div class="slider-header">
+                <label for="num-stepup">Annual Step-Up Rate (%)</label>
+                <input type="number" id="num-stepup" class="control-input slider-num" min="0" max="50" step="1" value="10">
+              </div>
+              <input type="range" id="range-stepup" class="range-input" min="0" max="50" step="1" value="10">
+            </div>
+
+            <div class="slider-block">
+              <div class="slider-header">
+                <label for="num-rate">Expected Annual Return (% p.a.)</label>
+                <input type="number" id="num-rate" class="control-input slider-num" min="1" max="30" step="0.5" value="12">
+              </div>
+              <input type="range" id="range-rate" class="range-input" min="1" max="30" step="0.5" value="12">
+            </div>
+
+            <div class="slider-block">
+              <div class="slider-header">
+                <label for="num-years">Investment Tenure (Years)</label>
+                <input type="number" id="num-years" class="control-input slider-num" min="1" max="40" step="1" value="15">
+              </div>
+              <input type="range" id="range-years" class="range-input" min="1" max="40" step="1" value="15">
+            </div>
+
+            <div class="slider-block">
+              <div class="slider-header">
+                <label for="num-inflation">Inflation Rate (% Optional)</label>
+                <input type="number" id="num-inflation" class="control-input slider-num" min="0" max="15" step="0.5" value="6">
+              </div>
+              <input type="range" id="range-inflation" class="range-input" min="0" max="15" step="0.5" value="6">
+            </div>
+          </div>
+
+          <div>
+            <div class="result-grid">
+              <div class="result-tile highlight">
+                <div class="result-label">Total Wealth Corpus</div>
+                <div class="result-value" id="res-total">₹50,45,760</div>
+              </div>
+              <div class="result-tile">
+                <div class="result-label">Total Invested</div>
+                <div class="result-value" id="res-invested">₹18,00,000</div>
+              </div>
+              <div class="result-tile">
+                <div class="result-label">Est. Wealth Gain</div>
+                <div class="result-value" id="res-returns" style="color: #16A34A;">₹32,45,760</div>
+              </div>
+              <div class="result-tile">
+                <div class="result-label">Today's Real Value</div>
+                <div class="result-value" id="res-real">₹21,05,421</div>
+              </div>
+            </div>
+
+            <div class="chart-wrap">
+              <div class="chart-legend">
+                <span><span class="legend-dot" style="background: #94A3B8;"></span>Invested Capital</span>
+                <span><span class="legend-dot" style="background: #2563EB;"></span>Total Corpus Value</span>
+              </div>
+              <canvas id="sip-chart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1.05rem; color: var(--text-main);">Year-by-Year Growth Schedule</h3>
+        <div style="overflow-x: auto;">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Annual Contribution</th>
+                <th>Cumulative Invested</th>
+                <th>Cumulative Gains</th>
+                <th>Year-End Corpus</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- AdSense Unit -->
+      <div style="margin: 2rem 0; text-align: center;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6672302762343789"
+             data-ad-slot="auto"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="seo-section">
+        <h2>How Mutual Fund SIP, Step-Up SIP &amp; Compounding Work</h2>
+        <p>A Systematic Investment Plan (SIP) invests a fixed sum every month regardless of market volatility, benefiting from rupee-cost averaging and monthly compounding. Upgrading to a <strong>Step-Up SIP</strong> increases your contribution automatically every 12 months—unlocking dramatic exponential growth over 10 to 25 years.</p>
+        <ul style="padding-left: 1.25rem;">
+          <li><strong>Monthly SIP Formula:</strong> <code>FV = P × [((1 + r)^n − 1) / r] × (1 + r)</code> where <code>r = annualReturn / 12 / 100</code>.</li>
+          <li><strong>Step-Up SIP Simulation:</strong> Increases monthly installment by <code>(1 + stepUp%)</code> after every 12 months and compounds returns monthly.</li>
+          <li><strong>Inflation-Adjusted Value:</strong> Discounts final corpus by <code>(1 + inflation%)^years</code> so you see true purchasing power today.</li>
+        </ul>
+      </section>
+
+      <section class="seo-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>What formula is used to calculate Monthly SIP returns?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Standard monthly SIP compounding assumes deposits at the start of each month: M = P × [((1 + r)^n − 1) / r] × (1 + r), where P is the monthly SIP, r is the monthly rate (annual rate / 12 / 100), and n is total months.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How much extra wealth does a 10% Annual Step-Up SIP generate?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Increasing your monthly SIP by just 10% each year aligned with salary hikes dramatically accelerates compounding. Over 15 to 20 years at 12% returns, a 10% Step-Up SIP frequently produces nearly double the final corpus of a flat SIP.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Why include an inflation rate toggle in a mutual fund SIP calculator?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              A ₹1 Crore corpus 20 years from now will buy significantly less than ₹1 Crore buys today. Setting an inflation rate (such as 6%) reveals the real inflation-adjusted purchasing power in today's money.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-section">
+        <h2>Related Financial Calculators</h2>
+        <div class="related-grid">
+          <a href="/salary-calculator/" class="related-card">
+            <strong>In-Hand Salary Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Plan monthly surplus after PF &amp; income tax.</div>
+          </a>
+          <a href="/tools/calculators/emi/" class="related-card">
+            <strong>EMI Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Compare loan EMI cost vs SIP wealth creation.</div>
+          </a>
+          <a href="/gst-calculator/" class="related-card">
+            <strong>GST Calculator</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Compute inclusive &amp; exclusive GST quickly.</div>
+          </a>
+          <a href="/cgpa-to-percentage-calculator/" class="related-card">
+            <strong>CGPA to Percentage</strong>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Convert CBSE, VTU &amp; university grades.</div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <a href="/" class="brand-logo">
+          <span class="logo-mark">⚡</span>
+          <span class="logo-text">Ecrio<span class="logo-accent">X</span></span>
+        </a>
+        <p>Free, privacy-first browser utilities for PDF, Image, Text, and Finance workflows.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/tools/">All Tools</a>
+        <a href="/tools/calculators/">Calculators</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/tools-registry.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="tool.js"></script>
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

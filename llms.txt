@@ -22,7 +22,7 @@
 - [Image Resizer](https://ecriox.com/image-resizer/) | [Image Compressor](https://ecriox.com/tools/image-compressor/) | [Background Remover](https://ecriox.com/background-remover/)
 - [Online OCR Image to Text](https://ecriox.com/image-to-text/): Extract text from JPG, PNG, and screenshots in 1 click.
 - [Image Color Picker](https://ecriox.com/image-color-picker/): 10x eyedropper loupe for HEX, RGB, HSL, and CMYK codes.
-- [HEIC to JPG Converter](https://ecriox.com/heic-to-jpg/) | [PNG to WebP](https://ecriox.com/png-to-webp/) | [EXIF Metadata Remover](https://ecriox.com/image-metadata-remover/)
+- [HEIC to JPG Converter](https://ecriox.com/heic-to-jpg/) | [PNG to WebP](https://ecriox.com/png-to-webp/) | [WebP to JPG](https://ecriox.com/webp-to-jpg/) | [Photo & Signature Resizer](https://ecriox.com/photo-signature-resizer/) | [EXIF Metadata Remover](https://ecriox.com/image-metadata-remover/)
 
 ## Physics Virtual Labs (14 Interactive Sims)
 - [Physics Virtual Labs Hub](https://ecriox.com/physics-labs/)
@@ -44,6 +44,6 @@
 - [English Typing Test](https://ecriox.com/english-typing-test/) | [Programming Code Typing](https://ecriox.com/programming-typing-test/) | [Keyboard & Typing Games](https://ecriox.com/typing-games/) | [Speed Typing Certificate](https://ecriox.com/typing-certificate/)
 
 ## Calculators, Developer & Network Lab
-- [GST Calculator India (CGST/SGST/IGST)](https://ecriox.com/gst-calculator/) | [Loan EMI Calculator](https://ecriox.com/tools/calculators/emi/) | [Exact Age Calculator](https://ecriox.com/age-calculator/) | [Invoice Generator](https://ecriox.com/invoice-generator/)
+- [GST Calculator India (CGST/SGST/IGST)](https://ecriox.com/gst-calculator/) | [In-Hand Salary Calculator](https://ecriox.com/salary-calculator/) | [SIP & Lumpsum Calculator](https://ecriox.com/sip-calculator/) | [CGPA to Percentage](https://ecriox.com/cgpa-to-percentage-calculator/) | [Loan EMI Calculator](https://ecriox.com/tools/calculators/emi/) | [Exact Age Calculator](https://ecriox.com/age-calculator/) | [Invoice Generator](https://ecriox.com/invoice-generator/)
 - [Upload & Internet Speed Test](https://ecriox.com/internet-speed-test/) | [5G Band Checker](https://ecriox.com/5g-band-checker/) | [Wi-Fi Analyzer](https://ecriox.com/wifi-analyzer/) | [World Live Cameras](https://ecriox.com/world-live-cameras/)
 - [JSON Formatter](https://ecriox.com/tools/developer/json-formatter/) | [Base64](https://ecriox.com/tools/developer/base64/) | [SHA-256 Hash](https://ecriox.com/tools/developer/hash-generator/) | [UUID v4](https://ecriox.com/tools/developer/uuid-generator/) | [Lorem Ipsum](https://ecriox.com/tools/text/lorem-ipsum/)
